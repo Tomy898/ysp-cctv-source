@@ -1,7 +1,7 @@
 {
   "name": "央视频专属接口源",
-  "version": "2026.12.03",
-  "updated_at": "2026-12-03 01:18:15+0800",
+  "version": "2026.12.04",
+  "updated_at": "2026-12-04 05:23:59+0800",
   "generator": "scripts/update_source.py",
   "channel_count": 63,
   "groups": [
