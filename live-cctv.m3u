@@ -1,64 +1,32 @@
 #EXTM3U x-tvg-url="https://live.fanmingming.cn/e.xml"
-# 央视频 (实测排序: 分辨率优先, 同档比起播速度)
-#EXTINF:-1 tvg-name="CGTN英语" group-title="央视频",CGTN英语 (1080P)
-https://english-livebkali.cgtn.com/live/encgtn_0.m3u8
-#EXTINF:-1 tvg-name="CCTV13" group-title="央视频",CCTV13 (1080P)
-http://ali-m-l.cztv.com/channels/lantian/channel21/1080p.m3u8
-#EXTINF:-1 tvg-name="CGTN纪录" group-title="央视频",CGTN纪录 (1080P)
-https://english-livebkali.cgtn.com/live/doccgtn_0.m3u8
-#EXTINF:-1 tvg-name="CGTN法语" group-title="央视频",CGTN法语 (1080P)
-http://espanol-liveali.cgtn.com/hls/LSveOGBaBw41Ea7ukkVAUdKQ220802LSTexu6xAuFH8VZNBLE1ZNEa220802cd.m3u8
-#EXTINF:-1 tvg-name="CCTV2" group-title="央视频",CCTV2 (1080P)
-http://101.35.240.114:88/live.php?id=CCTV2
-#EXTINF:-1 tvg-name="CGTN西语" group-title="央视频",CGTN西语 (1080P)
-https://0472.org/hls/cgtnx.m3u8
-#EXTINF:-1 tvg-name="CGTN阿语" group-title="央视频",CGTN阿语 (1080P)
-https://0472.org/hls/cgtna.m3u8
+# 央视频 — 2026-12-22 实测直连；组内按分辨率降序、同档按起播升序
 #EXTINF:-1 tvg-name="CCTV-8K (1080p)" group-title="央视频",CCTV-8K (1080p) (1080P)
 http://192.151.150.154/live/cctv8k.m3u8
-#EXTINF:-1 tvg-name="兵器科技" group-title="央视频",兵器科技 (1080P)
-https://live.264788.xyz/channel/bingqikeji?streamid=530cb4e58bbc48b7fc26f5e0a2e47966&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
-#EXTINF:-1 tvg-name="CCTV第一剧场" group-title="央视频",CCTV第一剧场 (1080P)
-https://live.264788.xyz/channel/diyijuchang?streamid=d81e188b59ece96b7e8f1ce34aea3ef8&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
+#EXTINF:-1 tvg-name="CCTV13" group-title="央视频",CCTV13 (1080P)
+http://ali-m-l.cztv.com/channels/lantian/channel21/1080p.m3u8
 #EXTINF:-1 tvg-name="CCTV17" group-title="央视频",CCTV17 (1080P)
 https://live.264788.xyz/channel/cctv17?streamid=348c8c0c04a6d2b900e5a3bcb4af8ce1&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
 #EXTINF:-1 tvg-name="CCTV怀旧剧场" group-title="央视频",CCTV怀旧剧场 (1080P)
 https://live.264788.xyz/channel/huaijiujuchang?streamid=7e5d1abdddde08f588234f3f640f75ff&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
-#EXTINF:-1 tvg-name="风云剧场" group-title="央视频",风云剧场 (1080P)
-https://live.264788.xyz/channel/fengyunjuchang?streamid=31e7b5b7032d25dd215a4069cdee1a48&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
 #EXTINF:-1 tvg-name="CCTV文化精品" group-title="央视频",CCTV文化精品 (1080P)
 https://live.264788.xyz/channel/yangshiwenhuajingpin?streamid=bc185d1ef1e528922e83efd845006277&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
-#EXTINF:-1 tvg-name="CHC影迷电影" group-title="央视频",CHC影迷电影 (720P)
-http://101.35.240.114:88/live.php?id=CHC影迷电影
-#EXTINF:-1 tvg-name="CCTV14" group-title="央视频",CCTV14 (720P)
-http://101.35.240.114:88/live.php?id=CCTV14
-#EXTINF:-1 tvg-name="CCTV8" group-title="央视频",CCTV8 (720P)
-http://101.35.240.114:88/live.php?id=CCTV8
-#EXTINF:-1 tvg-name="CCTV5+" group-title="央视频",CCTV5+ (720P)
-http://101.35.240.114:88/live.php?id=CCTV5p
-#EXTINF:-1 tvg-name="CCTV15" group-title="央视频",CCTV15 (720P)
-http://101.35.240.114:88/live.php?id=CCTV15
-#EXTINF:-1 tvg-name="CCTV6" group-title="央视频",CCTV6 (720P)
-http://101.35.240.114:88/live.php?id=CCTV6
-#EXTINF:-1 tvg-name="CCTV5" group-title="央视频",CCTV5 (720P)
-http://101.35.240.114:88/live.php?id=CCTV5
-#EXTINF:-1 tvg-name="CCTV9" group-title="央视频",CCTV9 (720P)
-http://101.35.240.114:88/live.php?id=CCTV9
-#EXTINF:-1 tvg-name="CCTV11" group-title="央视频",CCTV11 (720P)
-http://101.35.240.114:88/live.php?id=CCTV11
-#EXTINF:-1 tvg-name="CCTV10" group-title="央视频",CCTV10 (720P)
-http://101.35.240.114:88/live.php?id=CCTV10
-#EXTINF:-1 tvg-name="CCTV12" group-title="央视频",CCTV12 (720P)
-http://101.35.240.114:88/live.php?id=CCTV12
-#EXTINF:-1 tvg-name="CCTV4" group-title="央视频",CCTV4 (720P)
-http://101.35.240.114:88/live.php?id=CCTV4
-#EXTINF:-1 tvg-name="CGTN" group-title="央视频",CGTN (720P)
-http://english-livetx.cgtn.com/hls/yypdyyctzb_hd.m3u8
-#EXTINF:-1 tvg-name="CCTV1" group-title="央视频",CCTV1 (720P)
-http://101.35.240.114:88/live.php?id=CCTV1
-#EXTINF:-1 tvg-name="CCTV3" group-title="央视频",CCTV3 (720P)
-http://101.35.240.114:88/live.php?id=CCTV3
-#EXTINF:-1 tvg-name="CCTV7" group-title="央视频",CCTV7 (720P)
-http://101.35.240.114:88/live.php?id=CCTV7
+#EXTINF:-1 tvg-name="CCTV第一剧场" group-title="央视频",CCTV第一剧场 (1080P)
+https://live.264788.xyz/channel/diyijuchang?streamid=d81e188b59ece96b7e8f1ce34aea3ef8&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
+#EXTINF:-1 tvg-name="CGTN法语" group-title="央视频",CGTN法语 (1080P)
+http://espanol-liveali.cgtn.com/hls/LSveOGBaBw41Ea7ukkVAUdKQ220802LSTexu6xAuFH8VZNBLE1ZNEa220802cd.m3u8
+#EXTINF:-1 tvg-name="CGTN纪录" group-title="央视频",CGTN纪录 (1080P)
+https://english-livebkali.cgtn.com/live/doccgtn_0.m3u8
+#EXTINF:-1 tvg-name="CGTN英语" group-title="央视频",CGTN英语 (1080P)
+https://english-livebkali.cgtn.com/live/encgtn_0.m3u8
+#EXTINF:-1 tvg-name="CGTN西语" group-title="央视频",CGTN西语 (1080P)
+https://0472.org/hls/cgtnx.m3u8
+#EXTINF:-1 tvg-name="CGTN阿语" group-title="央视频",CGTN阿语 (1080P)
+https://0472.org/hls/cgtna.m3u8
 #EXTINF:-1 tvg-name="CCTV-4 Europe" group-title="央视频",CCTV-4 Europe (720P)
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/cctv_4/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-name="CCTV5+体育赛事" group-title="央视频",CCTV5+体育赛事 (720P)
+http://113.98.11.46:3000/641886773
+#EXTINF:-1 tvg-name="CCTV5体育" group-title="央视频",CCTV5体育 (720P)
+http://113.98.11.46:3000/641886683
+#EXTINF:-1 tvg-name="CGTN" group-title="央视频",CGTN (720P)
+http://english-livetx.cgtn.com/hls/yypdyyctzb_hd.m3u8

@@ -23,6 +23,12 @@
       "type": 0,
       "url": "https://raw.githubusercontent.com/Tomy898/ysp-cctv-source/main/live-hmt.m3u",
       "playerType": 1
+    },
+    {
+      "name": "影视轮播",
+      "type": 0,
+      "url": "https://raw.githubusercontent.com/Tomy898/ysp-cctv-source/main/live-movie.m3u",
+      "playerType": 1
     }
   ],
   "sites": [],

@@ -1,6 +1,8 @@
 #EXTM3U x-tvg-url="https://live.fanmingming.cn/e.xml"
-# 港澳台 (实测排序: 分辨率优先, 同档比起播速度)
-#EXTINF:-1 tvg-name="凤凰中文" group-title="港澳台",凤凰中文 (720P)
-http://101.35.240.114:88/phenix.php?id=fhzw
-#EXTINF:-1 tvg-name="凤凰资讯" group-title="港澳台",凤凰资讯 (720P)
-http://101.35.240.114:88/phenix.php?id=fhzx
+# 港澳台 — 2026-12-22 实测直连；组内按分辨率降序、同档按起播升序
+#EXTINF:-1 tvg-name="凤凰中文台" group-title="港澳台",凤凰中文台 (720P)
+http://bobohome.ignorelist.com:20247/fengshows?id=2.m3u8
+#EXTINF:-1 tvg-name="凤凰资讯台" group-title="港澳台",凤凰资讯台 (720P)
+http://bobohome.ignorelist.com:20247/fengshows?id=1.m3u8
+#EXTINF:-1 tvg-name="凤凰香港台" group-title="港澳台",凤凰香港台 (720P)
+http://bobohome.ignorelist.com:20247/fengshows?id=3.m3u8
