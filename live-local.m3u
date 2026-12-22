@@ -1,17 +1,431 @@
 #EXTM3U x-tvg-url="https://live.fanmingming.cn/e.xml"
-# 地方台 — 2026-12-22 实测直连；组内按分辨率降序、同档按起播升序
+# 地方台 — 2026-12-22 实测；排序：分辨率降序 → 无鉴权优先 → 起播升序
 #EXTINF:-1 tvg-name="苏州4K" group-title="地方台",苏州4K (1080P)
 https://tylive.kan0512.com/norecord/csztv4k_4k.m3u8
+#EXTINF:-1 tvg-name="亳州综合" group-title="地方台",亳州综合 (1080P)
+http://zbbf2.ahbztv.com/live/416.m3u8
+#EXTINF:-1 tvg-name="宜昌综合" group-title="地方台",宜昌综合 (1080P)
+http://liveplay.ycrmt.cn/sxgd/zhpd.m3u8
+#EXTINF:-1 tvg-name="内蒙阿拉善新闻综合" group-title="地方台",内蒙阿拉善新闻综合 (1080P)
+http://play1-qk.nmtv.cn/live/1735547046115053.m3u8
+#EXTINF:-1 tvg-name="淮北矿业" group-title="地方台",淮北矿业 (1080P)
+http://xcblive.hbcoal.com/3/sd/live.m3u8
+#EXTINF:-1 tvg-name="宜昌旅游" group-title="地方台",宜昌旅游 (1080P)
+http://liveplay.ycrmt.cn/sxgd/lysh.m3u8
+#EXTINF:-1 tvg-name="玉山" group-title="地方台",玉山 (1080P)
+https://play-a2.quklive.com/live/1744269699236128.m3u8
+#EXTINF:-1 tvg-name="内蒙呼市新闻综合" group-title="地方台",内蒙呼市新闻综合 (1080P)
+http://play1-qk.nmtv.cn/live/1735545967595013.m3u8
+#EXTINF:-1 tvg-name="内蒙乌海新闻综合" group-title="地方台",内蒙乌海新闻综合 (1080P)
+http://play1-qk.nmtv.cn/live/1735546358166026.m3u8
+#EXTINF:-1 tvg-name="内蒙鄂尔多斯新闻综合" group-title="地方台",内蒙鄂尔多斯新闻综合 (1080P)
+http://play1-qk.nmtv.cn/live/1735546299241021.m3u8
+#EXTINF:-1 tvg-name="内蒙兴安盟新闻综合" group-title="地方台",内蒙兴安盟新闻综合 (1080P)
+http://play1-qk.nmtv.cn/live/1735546886977046.m3u8
+#EXTINF:-1 tvg-name="南康" group-title="地方台",南康 (1080P)
+http://play-a2.quklive.com/live/1758525653004384.m3u8
+#EXTINF:-1 tvg-name="内蒙辽通新闻综合" group-title="地方台",内蒙辽通新闻综合 (1080P)
+http://play1-qk.nmtv.cn/live/1735546745882037.m3u8
+#EXTINF:-1 tvg-name="内蒙锡林郭勒综合" group-title="地方台",内蒙锡林郭勒综合 (1080P)
+http://play1-qk.nmtv.cn/live/1735546994821050.m3u8
+#EXTINF:-1 tvg-name="信丰" group-title="地方台",信丰 (1080P)
+http://play-a2.quklive.com/live/1761874123034214.m3u8
+#EXTINF:-1 tvg-name="内蒙包头新闻综合" group-title="地方台",内蒙包头新闻综合 (1080P)
+http://play1-qk.nmtv.cn/live/1735546150395017.m3u8
+#EXTINF:-1 tvg-name="内蒙乌海都市生活" group-title="地方台",内蒙乌海都市生活 (1080P)
+http://live.wuhainews.org.cn/dssh/sd/live.m3u8
+#EXTINF:-1 tvg-name="中山综合" group-title="地方台",中山综合 (1080P)
+http://v.zsbtv.com.cn/lsdream/qTl38me/1000/live.m3u8
+#EXTINF:-1 tvg-name="乐至综合频道" group-title="地方台",乐至综合频道 (1080P)
+http://175.155.106.72:89/live1/live1.m3u8
+#EXTINF:-1 tvg-name="石阡" group-title="地方台",石阡 (1080P)
+http://cmsrtmp.todcy.cn/live/154/c6cc918d93fc47b1ad882de4c80eb496/c6cc918d93fc47b1ad882de4c80eb496.m3u8
+#EXTINF:-1 tvg-name="青川新闻综合" group-title="地方台",青川新闻综合 (1080P)
+http://qcfile.qcrmt.com:80/nmip-media/channellive/channel100933/playlist.m3u8
+#EXTINF:-1 tvg-name="泸县新闻综合" group-title="地方台",泸县新闻综合 (1080P)
+http://lxfile.lxxcb.cn/nmip-media/channellive/channel103799/playlist.m3u8
+#EXTINF:-1 tvg-name="章贡" group-title="地方台",章贡 (1080P)
+http://218.95.14.41:8000/hls/stream0.m3u8
+#EXTINF:-1 tvg-name="西安一套" group-title="地方台",西安一套 (1080P)
+http://xatv-yt.xiancity.cn/live/1/index.m3u8
+#EXTINF:-1 tvg-name="内蒙乌兰察布新闻综合" group-title="地方台",内蒙乌兰察布新闻综合 (1080P)
+http://play1-qk.nmtv.cn/live/1735546836103043.m3u8
+#EXTINF:-1 tvg-name="西安四套" group-title="地方台",西安四套 (1080P)
+http://xatv-yt.xiancity.cn/live/4/index.m3u8
+#EXTINF:-1 tvg-name="广安新闻综合" group-title="地方台",广安新闻综合 (1080P)
+http://live1.gatv.com.cn:85/live/XWZH.m3u8
+#EXTINF:-1 tvg-name="望谟" group-title="地方台",望谟 (1080P)
+http://cmsrtmp.todcy.cn/live/167/64df598530b044a68632460c53cffb09/64df598530b044a68632460c53cffb09.m3u8
+#EXTINF:-1 tvg-name="邯郸科技教育" group-title="地方台",邯郸科技教育 (1080P)
+https://jwcdnqx.hebyun.com.cn/live/hdkj/1500k/tzwj_video.m3u8
+#EXTINF:-1 tvg-name="河东综合" group-title="地方台",河东综合 (1080P)
+https://alivealone302.litenews.cn/191/21838cacf6bb48efbc3bee9c7ca5ecd5/playlist.m3u8?k=2252e6a7442f8a625edbaefa74c705d3&t=1797908258
+#EXTINF:-1 tvg-name="广安文旅" group-title="地方台",广安文旅 (1080P)
+http://live1.gatv.com.cn:85/live/GGPD.m3u8
+#EXTINF:-1 tvg-name="黑水新闻综合" group-title="地方台",黑水新闻综合 (1080P)
+http://live.schstv.com:90/live/xwzh.m3u8
+#EXTINF:-1 tvg-name="天津都市" group-title="地方台",天津都市 (1080P)
+http://ak.cj022.com:10080/hls/5/index.m3u8
+#EXTINF:-1 tvg-name="浙江国际" group-title="地方台",浙江国际 (1080P)
+https://ali-m-l.cztv.com/channels/lantian/channel010/1080p.m3u8
+#EXTINF:-1 tvg-name="东平综合" group-title="地方台",东平综合 (1080P)
+https://alivealone302.litenews.cn/187/8fccf62feb3c44c0aafbd751e656157b/playlist.m3u8?k=2f884b49adc79f4083fb021a8e5b3956&t=1797908260
+#EXTINF:-1 tvg-name="呼伦贝尔新闻综合" group-title="地方台",呼伦贝尔新闻综合 (1080P)
+http://play1-qk.nmtv.cn/live/1735546791130040.m3u8
+#EXTINF:-1 tvg-name="乐陵综合" group-title="地方台",乐陵综合 (1080P)
+https://alivealone302.litenews.cn/267/d7d6e3a17d33406396e13b610c3fb0ce/playlist.m3u8?k=3c319517df32dea485d19d2b3928f0de&t=1797908259
+#EXTINF:-1 tvg-name="兴隆" group-title="地方台",兴隆 (1080P)
+https://jwcdnqx.hebyun.com.cn/live/xlzh/1500k/tzwj_video.m3u8
+#EXTINF:-1 tvg-name="西安二套" group-title="地方台",西安二套 (1080P)
+http://xatv-yt.xiancity.cn/live/2/index.m3u8
+#EXTINF:-1 tvg-name="金寨" group-title="地方台",金寨 (1080P)
+http://file.kanjinzhai.cn/hls/jinzhaixw/playlist.m3u8
+#EXTINF:-1 tvg-name="丽水庆元综合" group-title="地方台",丽水庆元综合 (1080P)
+http://l.cztvcloud.com/channels/lantian/SXqingyuan1/720p.m3u8
+#EXTINF:-1 tvg-name="长清新闻" group-title="地方台",长清新闻 (1080P)
+http://play-a11.quklive.com/live/1689126294179076.m3u8
+#EXTINF:-1 tvg-name="巴南综合" group-title="地方台",巴南综合 (1080P)
+http://live.cqbntv.com/bnmc/tv0709.m3u8
+#EXTINF:-1 tvg-name="广德生活" group-title="地方台",广德生活 (1080P)
+https://live.gdtv.ah.cn/live/newsTV.m3u8
+#EXTINF:-1 tvg-name="上虞新闻" group-title="地方台",上虞新闻 (1080P)
+http://l.cztvcloud.com/channels/lantian/SXshangyu1/720p.m3u8
+#EXTINF:-1 tvg-name="浙江民生休闲" group-title="地方台",浙江民生休闲 (1080P)
+https://ali-m-l.cztv.com/channels/lantian/channel006/1080p.m3u8
+#EXTINF:-1 tvg-name="浙江公共新闻" group-title="地方台",浙江公共新闻 (1080P)
+https://ali-m-l.cztv.com/channels/lantian/channel007/1080p.m3u8
+#EXTINF:-1 tvg-name="金乡综合" group-title="地方台",金乡综合 (1080P)
+https://alivealone302.litenews.cn/129/bb7fd61fcc61444ba786a7da7ebe4325/playlist.m3u8?k=2a841854c7dbdc021d8075b5aeb2f125&t=1797908258
+#EXTINF:-1 tvg-name="浙江教科影视" group-title="地方台",浙江教科影视 (1080P)
+https://ali-m-l.cztv.com/channels/lantian/channel004/1080p.m3u8
+#EXTINF:-1 tvg-name="鱼台生活" group-title="地方台",鱼台生活 (1080P)
+https://alivealone302.litenews.cn/63/07076ab338564f45b5de93d6be25d15c/playlist.m3u8?k=d2af14190fea31acdb708987ce1f78f9&t=1797908259
+#EXTINF:-1 tvg-name="鱼台新闻" group-title="地方台",鱼台新闻 (1080P)
+https://alivealone302.litenews.cn/63/513ae5b367f24751a14e36db65237035/playlist.m3u8?k=ce3fb1dafd0cfbeed36c07f1e95c89fe&t=1797908259
+#EXTINF:-1 tvg-name="浙江少儿" group-title="地方台",浙江少儿 (1080P)
+https://ali-m-l.cztv.com/channels/lantian/channel008/1080p.m3u8
+#EXTINF:-1 tvg-name="平度新闻" group-title="地方台",平度新闻 (1080P)
+https://alivealone302.litenews.cn/45/807338f470e6432f9595791c50ec290b/playlist.m3u8?k=a183deb3b68969935ec68f2a40f8494a&t=1797908258
+#EXTINF:-1 tvg-name="雅安文化" group-title="地方台",雅安文化 (1080P)
+https://play.yunxya.com/channellive/whsh.m3u8
+#EXTINF:-1 tvg-name="四川科教" group-title="地方台",四川科教 (1080P)
+http://182.150.115.21:8030/pcgacg/pcgacg_0.m3u8
+#EXTINF:-1 tvg-name="莱西生活" group-title="地方台",莱西生活 (1080P)
+https://alivealone302.litenews.cn/253/102010c7bdfb471ab50fdb56f6d3fb60/playlist.m3u8?k=5ab930032fbd4f348bf7861917210b62&t=1797908258
+#EXTINF:-1 tvg-name="峄城综合" group-title="地方台",峄城综合 (1080P)
+https://alivealone302.litenews.cn/209/da1cbd21728444569fd638642e034edf/playlist.m3u8?k=4dd936c6144a6ad8cce23f7c86aa9be6&t=1797908259
+#EXTINF:-1 tvg-name="雅安新闻" group-title="地方台",雅安新闻 (1080P)
+https://play.yunxya.com/channellive/xinwen.m3u8
+#EXTINF:-1 tvg-name="安丘综合" group-title="地方台",安丘综合 (1080P)
+https://alivealone302.litenews.cn/137/3442fc7ba2744a4b899f1d4c43b8d01f/playlist.m3u8?k=5b0860ee25b3f908088c7cdaeaa33478&t=1797908259
+#EXTINF:-1 tvg-name="曹县综合" group-title="地方台",曹县综合 (1080P)
+https://alivealone302.litenews.cn/87/17899f8e9ec8476991285406f464ed29/playlist.m3u8?k=e4d58b0e72e1804b5cf17096420a2fbe&t=1797908259
+#EXTINF:-1 tvg-name="西安七套" group-title="地方台",西安七套 (1080P)
+http://xatv-yt.xiancity.cn/live/7/index.m3u8
+#EXTINF:-1 tvg-name="西安戏剧影视" group-title="地方台",西安戏剧影视 (1080P)
+https://xatv-yt.xiancity.cn/live/4/index.m3u8
+#EXTINF:-1 tvg-name="临沭综合" group-title="地方台",临沭综合 (1080P)
+https://alivealone302.litenews.cn/167/ccb6d0904c4545c796a46d0b8ab8f974/playlist.m3u8?k=03edf2763f2ea91839201f820b9f4905&t=1797908258
+#EXTINF:-1 tvg-name="上虞新尚都" group-title="地方台",上虞新尚都 (1080P)
+http://l.cztvcloud.com/channels/lantian/SXshangyu3/720p.m3u8
+#EXTINF:-1 tvg-name="嘉善" group-title="地方台",嘉善 (1080P)
+https://p2hs.vzan.com/slowlive/633251673265558519/live.m3u8
+#EXTINF:-1 tvg-name="平度生活" group-title="地方台",平度生活 (1080P)
+https://alivealone302.litenews.cn/45/1ec11ad4f7e544bbbbaa4cef58eb6c0d/playlist.m3u8?k=511e7c47043b7886843169f136a56695&t=1797908258
+#EXTINF:-1 tvg-name="麻城综合" group-title="地方台",麻城综合 (1080P)
+https://video.yscxy.cn:8888/mctv1.m3u8
+#EXTINF:-1 tvg-name="沂水生活" group-title="地方台",沂水生活 (1080P)
+https://alivealone302.litenews.cn/145/e59cec1353f945e5b07662db7e203d2b/playlist.m3u8?k=cfe0cbecc75641f71b4411ae41e6da0a&t=1797908258
+#EXTINF:-1 tvg-name="武城综合" group-title="地方台",武城综合 (1080P)
+https://alivealone302.litenews.cn/33/a062f1f6a92443149bfd4449a9230a27/playlist.m3u8?k=90990de25402749eafa1bf3d73a91096&t=1797908259
+#EXTINF:-1 tvg-name="丽水青田综合" group-title="地方台",丽水青田综合 (1080P)
+http://l.cztvcloud.com/channels/lantian/SXqingtian1/720p.m3u8
+#EXTINF:-1 tvg-name="璧山综合" group-title="地方台",璧山综合 (1080P)
+http://222.179.42.129:8181/hls1.m3u8
+#EXTINF:-1 tvg-name="莱阳综合" group-title="地方台",莱阳综合 (1080P)
+https://alivealone302.litenews.cn/241/697e17a5340449aca500749100d3f458/playlist.m3u8?k=667e255e4b08a37265b87fab7a03c01f&t=1797908258
+#EXTINF:-1 tvg-name="武城综艺" group-title="地方台",武城综艺 (1080P)
+https://alivealone302.litenews.cn/33/af3e15a0a9b449358c7f2252a2827de5/playlist.m3u8?k=8092801822916a72b6a31574eef5d834&t=1797908259
+#EXTINF:-1 tvg-name="蒙城" group-title="地方台",蒙城 (1080P)
+https://p2hs.vzan.com/200263/698384284379943742/live.m3u8?zbid=200263&tpid=1914190744
+#EXTINF:-1 tvg-name="青州综合" group-title="地方台",青州综合 (1080P)
+https://alivealone302.litenews.cn/125/e69ca652bb4642438ce6901687d43baa/playlist.m3u8?k=edf1e7336c825ce7712688fc6f5f4044&t=1797908259
+#EXTINF:-1 tvg-name="郯城1" group-title="地方台",郯城1 (1080P)
+https://alivealone302.litenews.cn/83/b583b63e08e54d2dbbb84e6966cbc38d/playlist.m3u8?k=7f9ba7ad682f1cde273f8b6a2b2346fa&t=1797908258
+#EXTINF:-1 tvg-name="乐陵综艺" group-title="地方台",乐陵综艺 (1080P)
+https://alivealone302.litenews.cn/267/e578295190e1495eb70d9ef855176eaa/playlist.m3u8?k=f79b92ac6a22339d8e39f912c1fccc13&t=1797908259
+#EXTINF:-1 tvg-name="金乡生活" group-title="地方台",金乡生活 (1080P)
+https://alivealone302.litenews.cn/129/ad461c2549aa4e3e90da924ed10a5f03/playlist.m3u8?k=2b1351fd58caec31b704c74ae5f54238&t=1797908258
+#EXTINF:-1 tvg-name="温州" group-title="地方台",温州 (1080P)
+https://l.cztvcloud.com/channels/lantian/sxchannel03/1080p.m3u8
+#EXTINF:-1 tvg-name="塔城三套" group-title="地方台",塔城三套 (1080P)
+http://218.84.35.38:3000/m3u8/live/tctv-3/index.m3u8
+#EXTINF:-1 tvg-name="浙江经视" group-title="地方台",浙江经视 (1080P)
+https://ali-m-l.cztv.com/channels/lantian/channel003/1080p.m3u8
+#EXTINF:-1 tvg-name="梁山综合" group-title="地方台",梁山综合 (1080P)
+https://alivealone302.litenews.cn/89/cc5e4af8229c4366a5d316eae8cacae6/playlist.m3u8?k=7274b7149a8e0fe6d57489cdb89b2fe2&t=1797908258
+#EXTINF:-1 tvg-name="内蒙赤峰新闻综合" group-title="地方台",内蒙赤峰新闻综合 (1080P)
+http://play1-qk.nmtv.cn/live/1735546697341033.m3u8
+#EXTINF:-1 tvg-name="龙泉综合" group-title="地方台",龙泉综合 (1080P)
+http://l.cztvcloud.com/channels/lantian/SXsongyang1/720p.m3u8
+#EXTINF:-1 tvg-name="之江纪录" group-title="地方台",之江纪录 (1080P)
+https://ali-m-l.cztv.com/channels/lantian/channel012/1080p.m3u8
+#EXTINF:-1 tvg-name="郯城2" group-title="地方台",郯城2 (1080P)
+https://alivealone302.litenews.cn/83/ad4b20ff29d74494b60360a158cd75c4/playlist.m3u8?k=2079c0bd891b56c2af8c16c6f254d5a0&t=1797908258
+#EXTINF:-1 tvg-name="肥城生活" group-title="地方台",肥城生活 (1080P)
+https://alivealone302.litenews.cn/51/a0a622ce69e5489bac69dacc457bfa7b/playlist.m3u8?k=1d886410c33f6de8abe11b4836494bec&t=1797908260
+#EXTINF:-1 tvg-name="西安都市频道" group-title="地方台",西安都市频道 (1080P)
+https://xatv-yt.xiancity.cn/live/2/index.m3u8
+#EXTINF:-1 tvg-name="衢州衢江综合" group-title="地方台",衢州衢江综合 (1080P)
+http://l.cztvcloud.com/channels/lantian/SXqujiang1/720p.m3u8
+#EXTINF:-1 tvg-name="诸暨" group-title="地方台",诸暨 (1080P)
+http://l.cztvcloud.com/channels/lantian/SXzhuji3/720p.m3u8
+#EXTINF:-1 tvg-name="沂水综合" group-title="地方台",沂水综合 (1080P)
+https://alivealone302.litenews.cn/145/3747a14c81ee4cd3a67aa7b9edfd7e02/playlist.m3u8?k=316304a681c91d27f00e543165d0b4ac&t=1797908258
+#EXTINF:-1 tvg-name="荥经" group-title="地方台",荥经 (1080P)
+https://m3u8channel-yj.yunxya.com/nmip-media/channellive/channel101140/playlist.m3u8
+#EXTINF:-1 tvg-name="西安五套" group-title="地方台",西安五套 (1080P)
+http://xatv-yt.xiancity.cn/live/5/index.m3u8
+#EXTINF:-1 tvg-name="高青综合" group-title="地方台",高青综合 (1080P)
+https://alivealone302.litenews.cn/61/b6a7086cc9e847b3af6a32367d9e6f16/playlist.m3u8?k=7c3ad4e2b0a79d1441327a4b485a85a9&t=1797908260
+#EXTINF:-1 tvg-name="驻马店新闻" group-title="地方台",驻马店新闻 (1080P)
+https://p2hs.vzan.com/slowlive/856224149274600377/live.m3u8
+#EXTINF:-1 tvg-name="浙江钱江都市" group-title="地方台",浙江钱江都市 (1080P)
+https://ali-m-l.cztv.com/channels/lantian/channel002/1080p.m3u8
+#EXTINF:-1 tvg-name="西安丝路频道" group-title="地方台",西安丝路频道 (1080P)
+https://xatv-yt.xiancity.cn/live/5/index.m3u8
+#EXTINF:-1 tvg-name="瑞金" group-title="地方台",瑞金 (1080P)
+http://play-a2.quklive.com/live/1760408109205119.m3u8
+#EXTINF:-1 tvg-name="吉木萨尔" group-title="地方台",吉木萨尔 (1080P)
+http://218.31.201.189:9000/shiping1/prog_index.m3u8
+#EXTINF:-1 tvg-name="莱州综合" group-title="地方台",莱州综合 (1080P)
+https://alivealone302.litenews.cn/239/73fb801e56694ed0a85d8d74009fba8e/playlist.m3u8?k=39e16f9c32a792a41ef591cf4b21778b&t=1797908258
+#EXTINF:-1 tvg-name="任城影视" group-title="地方台",任城影视 (1080P)
+https://alivealone302.litenews.cn/73/8335c86a46884e4295d741d4d98fc315/playlist.m3u8?k=bb9a0f394fbe24bfaedd6d5cd074bb10&t=1797908258
+#EXTINF:-1 tvg-name="西安移动电视" group-title="地方台",西安移动电视 (1080P)
+https://xatv-yt.xiancity.cn/live/7/index.m3u8
+#EXTINF:-1 tvg-name="济阳影视" group-title="地方台",济阳影视 (1080P)
+https://alivealone302.litenews.cn/85/1527ae3203724176bfca87dd3f0954ee/playlist.m3u8?k=294c8c5b050933586508185fa505f8a3&t=1797908258
+#EXTINF:-1 tvg-name="蓬莱综合" group-title="地方台",蓬莱综合 (1080P)
+https://alivealone302.litenews.cn/109/02dc014cb885430d8856103f1b98e3fc/playlist.m3u8?k=53bf8ef3dab9e59a41b7bfdda9a7764c&t=1797908258
+#EXTINF:-1 tvg-name="昌乐综合" group-title="地方台",昌乐综合 (1080P)
+https://alivealone302.litenews.cn/1/e6630b8dd96a49d1b59a815737a4885c/playlist.m3u8?k=f66b4c332be8fe6d6deee4e0de62af9f&t=1797908259
+#EXTINF:-1 tvg-name="利津文化" group-title="地方台",利津文化 (1080P)
+https://alivealone302.litenews.cn/153/12f815bee68c4b53acbe7a3d7f680aa7/playlist.m3u8?k=b89900791ea2bfce84a533840c83a18e&t=1797908259
+#EXTINF:-1 tvg-name="西安新闻综合" group-title="地方台",西安新闻综合 (1080P)
+https://xatv-yt.xiancity.cn/live/1/index.m3u8
+#EXTINF:-1 tvg-name="泰山" group-title="地方台",泰山 (1080P)
+https://alivealone302.litenews.cn/263/c22bd61a847a4723bfd30ddbbd12a2ae/playlist.m3u8?k=3a18b874f480585cbaa67b14f4d29788&t=1797908260
+#EXTINF:-1 tvg-name="台儿庄新闻" group-title="地方台",台儿庄新闻 (1080P)
+https://alivealone302.litenews.cn/185/202304_1651887512488185856/playlist.m3u8?k=75b3d15ff5382119eb2e63a8b124ae7f&t=1797908259
+#EXTINF:-1 tvg-name="崂山" group-title="地方台",崂山 (1080P)
+https://alivealone302.litenews.cn/295/a54b85aff0ef4d45bf606ef3c7884d3d/playlist.m3u8?k=5cafca4d54f731327ee41a5a3ebd2bba&t=1797908258
+#EXTINF:-1 tvg-name="利津新闻" group-title="地方台",利津新闻 (1080P)
+https://alivealone302.litenews.cn/153/572d54b4df51427a97c77d6b69c2421c/playlist.m3u8?k=4768e20ba18b3e49fcc4c1db327cd66a&t=1797908259
+#EXTINF:-1 tvg-name="邯郸公共" group-title="地方台",邯郸公共 (1080P)
+https://jwcdnqx.hebyun.com.cn/live/hdgg/1500k/tzwj_video.m3u8
+#EXTINF:-1 tvg-name="金河口" group-title="地方台",金河口 (1080P)
+http://pili-live-hls.227.i2863.com/i2863-227/live_227_687291.m3u8
+#EXTINF:-1 tvg-name="河东影视" group-title="地方台",河东影视 (1080P)
+https://alivealone302.litenews.cn/191/c15fdbc5161e45808c55c45eba8fda1d/playlist.m3u8?k=c1939bdc8f67542c352072b59156598e&t=1797908258
+#EXTINF:-1 tvg-name="黄岛生活" group-title="地方台",黄岛生活 (1080P)
+https://alivealone302.litenews.cn/227/fc4f8ec50d0b4a95a8b17d91c9bfec30/playlist.m3u8?k=67e3d1cb827b8f0e0f1a8dba4fc2bf68&t=1797908258
+#EXTINF:-1 tvg-name="济阳综合" group-title="地方台",济阳综合 (1080P)
+https://alivealone302.litenews.cn/85/0712501e108d4494b30851e7b527a4da/playlist.m3u8?k=80015eeca1e0d7ca197003403a81452f&t=1797908258
+#EXTINF:-1 tvg-name="广饶新闻" group-title="地方台",广饶新闻 (1080P)
+https://alivealone302.litenews.cn/237/a3eb3268ebaf4240ba40118803e66e81/playlist.m3u8?k=4202af667cb35614e95e7f67505467c9&t=1797908259
+#EXTINF:-1 tvg-name="名山综合频道" group-title="地方台",名山综合频道 (1080P)
+https://m3u8channel-ms.yunxya.com/nmip-media/channellive/channel100249/playlist.m3u8
+#EXTINF:-1 tvg-name="潍坊高新区" group-title="地方台",潍坊高新区 (1080P)
+https://alivealone302.litenews.cn/421/73c76d35421345028653ea23a53db553/playlist.m3u8?k=9aad5b87e89e5a07553e6cade8457543&t=1797908259
+#EXTINF:-1 tvg-name="双滦新闻" group-title="地方台",双滦新闻 (1080P)
+https://jwcdnqx.hebyun.com.cn/live/slxw/1500k/tzwj_video.m3u8
+#EXTINF:-1 tvg-name="石河子新闻综合" group-title="地方台",石河子新闻综合 (1080P)
+http://124.88.144.73:1935/live/xwzh/playlist.m3u8?zxinjd
+#EXTINF:-1 tvg-name="布尔津汉语综合" group-title="地方台",布尔津汉语综合 (1080P)
+https://st-video.xjmty.com/fs/livedit/6fc961a3e0f06313/c9338510613c6394.m3u8
+#EXTINF:-1 tvg-name="洪雅" group-title="地方台",洪雅 (1080P)
+https://dg1sy-livehls.migucloud.com/live/TIMV9AKA_C0/playlist.m3u8
+#EXTINF:-1 tvg-name="旺苍新闻综合" group-title="地方台",旺苍新闻综合 (1080P)
+http://channel.wcrmt.cn:80/nmip-media/channellive/channel105268/playlist.m3u8
+#EXTINF:-1 tvg-name="任城新闻" group-title="地方台",任城新闻 (1080P)
+https://alivealone302.litenews.cn/73/496121efe22945dea02ab6c28519359a/playlist.m3u8?k=8a48610529a78df6bebd453f088a34f0&t=1797908258
+#EXTINF:-1 tvg-name="布尔津哈语综合" group-title="地方台",布尔津哈语综合 (1080P)
+https://st-video.xjmty.com/fs/livedit/e55abfa37af26e19/8ce9971c2177b3dd.m3u8
+#EXTINF:-1 tvg-name="莱西综合" group-title="地方台",莱西综合 (1080P)
+https://alivealone302.litenews.cn/253/2829e3f24b8a4705aaf48c9826e300b1/playlist.m3u8?k=dda4bceabe52c75588e147c3e7c0bd20&t=1797908258
+#EXTINF:-1 tvg-name="八师石河子" group-title="地方台",八师石河子 (1080P)
+http://124.88.144.73:1935/live/xwzh/playlist.m3u8
+#EXTINF:-1 tvg-name="胶州生活" group-title="地方台",胶州生活 (1080P)
+https://alivealone302.litenews.cn/305/c663c037b5c345cdbe92a1e77e4c8710/playlist.m3u8?k=46ddd9b3442000fb80f8824270e28441&t=1797908258
+#EXTINF:-1 tvg-name="甘南综合" group-title="地方台",甘南综合 (1080P)
+https://masterpull.hljtv.com/live/YbFyF4Jb.m3u8
+#EXTINF:-1 tvg-name="新疆可克达拉综合" group-title="地方台",新疆可克达拉综合 (1080P)
+http://test5.btzx.com.cn/live/kkdl.stream/playlist.m3u8
+#EXTINF:-1 tvg-name="井研新闻综合" group-title="地方台",井研新闻综合 (1080P)
+https://tvfile.jyrmt.cn/nmip-media/channellive/channel104452/playlist.m3u8
+#EXTINF:-1 tvg-name="讷河综合" group-title="地方台",讷河综合 (1080P)
+https://rmplive.hljtv.com/live/nehe.m3u8
+#EXTINF:-1 tvg-name="五常综合" group-title="地方台",五常综合 (1080P)
+https://masterpull.hljtv.com/live/R9bOklLT.m3u8
+#EXTINF:-1 tvg-name="泰来综合" group-title="地方台",泰来综合 (1080P)
+https://masterpull.hljtv.com/live/cfkAgOUK.m3u8
+#EXTINF:-1 tvg-name="三都" group-title="地方台",三都 (1080P)
+https://cmsrtmp.todcy.cn/live/dcsd/7d313580bfea4e48bd72133f8c0a5206/7d313580bfea4e48bd72133f8c0a5206.m3u8
+#EXTINF:-1 tvg-name="大竹" group-title="地方台",大竹 (1080P)
+https://lmt.dazhutv.cn/live1/live1.m3u8
+#EXTINF:-1 tvg-name="孙吴综合" group-title="地方台",孙吴综合 (1080P)
+https://rmplive.hljtv.com/live/sunwu.m3u8
+#EXTINF:-1 tvg-name="呼玛综合" group-title="地方台",呼玛综合 (1080P)
+https://rmplive.hljtv.com/live/huma.m3u8
+#EXTINF:-1 tvg-name="巴彦电视台" group-title="地方台",巴彦电视台 (1080P)
+https://rmplive.hljtv.com/live/bayan.m3u8
+#EXTINF:-1 tvg-name="克东综合" group-title="地方台",克东综合 (1080P)
+https://masterpull.hljtv.com/live/PO1DiGiN.m3u8
+#EXTINF:-1 tvg-name="虎林综合" group-title="地方台",虎林综合 (1080P)
+https://masterpull.hljtv.com/live/SJJAEqBS.m3u8
+#EXTINF:-1 tvg-name="望奎综合" group-title="地方台",望奎综合 (1080P)
+https://masterpull.hljtv.com/live/d3loVdqX.m3u8
+#EXTINF:-1 tvg-name="沂南综合" group-title="地方台",沂南综合 (1080P)
+https://alivealone302.litenews.cn/177/12fce576c4c2404b9c1d461a9d33dabe/playlist.m3u8?k=30772b5f75f74383ea6505904ec189f5&t=1797908258
+#EXTINF:-1 tvg-name="鄄城综合" group-title="地方台",鄄城综合 (1080P)
+https://blivealone302.litenews.cn/b141/bdc2125bc05546ce8a02e7b58747a518/index.m3u8?t=1797911859&k=69559b0b44d4e1eddcf56d7647ec45eb
+#EXTINF:-1 tvg-name="绥化综合" group-title="地方台",绥化综合 (1080P)
+https://rmplive.hljtv.com/live/suihua.m3u8
+#EXTINF:-1 tvg-name="汤原综合" group-title="地方台",汤原综合 (1080P)
+https://rmplive.hljtv.com/live/tangyuan.m3u8
+#EXTINF:-1 tvg-name="拜泉综合" group-title="地方台",拜泉综合 (1080P)
+https://rmplive.hljtv.com/live/baiquan.m3u8
+#EXTINF:-1 tvg-name="鸡东综合" group-title="地方台",鸡东综合 (1080P)
+https://masterpull.hljtv.com/live/o4NExHSz.m3u8
+#EXTINF:-1 tvg-name="漠河综合" group-title="地方台",漠河综合 (1080P)
+https://masterpull.hljtv.com/live/rlVvbTZN.m3u8
+#EXTINF:-1 tvg-name="安达综合" group-title="地方台",安达综合 (1080P)
+https://rmplive.hljtv.com/live/anda.m3u8
+#EXTINF:-1 tvg-name="东宁综合" group-title="地方台",东宁综合 (1080P)
+https://masterpull.hljtv.com/live/UQdxnsw8.m3u8
+#EXTINF:-1 tvg-name="尚志综合" group-title="地方台",尚志综合 (1080P)
+https://masterpull.hljtv.com/live/EQnKvoc9.m3u8
+#EXTINF:-1 tvg-name="依兰综合" group-title="地方台",依兰综合 (1080P)
+https://masterpull.hljtv.com/live/4sTJDdbE.m3u8
+#EXTINF:-1 tvg-name="呼兰综合" group-title="地方台",呼兰综合 (1080P)
+https://rmplive.hljtv.com/live/hulan.m3u8
+#EXTINF:-1 tvg-name="海林综合" group-title="地方台",海林综合 (1080P)
+https://rmplive.hljtv.com/live/hailin.m3u8
+#EXTINF:-1 tvg-name="滕州综合" group-title="地方台",滕州综合 (1080P)
+https://alivealone302.litenews.cn/103/755c13a0f07845da8570ce98374a89c5/playlist.m3u8?k=afe6e7339ea8463e765a825f40897a33&t=1797908259
+#EXTINF:-1 tvg-name="泾县新闻" group-title="地方台",泾县新闻 (1080P)
+https://apisave.jxnn.cn/hls/xwzonhe/playlist.m3u8
+#EXTINF:-1 tvg-name="肇源综合" group-title="地方台",肇源综合 (1080P)
+https://masterpull.hljtv.com/live/XkQg7QSI.m3u8
+#EXTINF:-1 tvg-name="铁力综合频道" group-title="地方台",铁力综合频道 (1080P)
+https://rmplive.hljtv.com/live/tieli.m3u8
+#EXTINF:-1 tvg-name="鸡西新闻" group-title="地方台",鸡西新闻 (1080P)
+https://masterpull.hljtv.com/live/uqFwlQDH.m3u8
+#EXTINF:-1 tvg-name="龙江综合" group-title="地方台",龙江综合 (1080P)
+https://masterpull.hljtv.com/live/vRSdDMSR.m3u8
+#EXTINF:-1 tvg-name="甘南县综合" group-title="地方台",甘南县综合 (1080P)
+https://rmplive.hljtv.com/live/gannan.m3u8
+#EXTINF:-1 tvg-name="方正综合" group-title="地方台",方正综合 (1080P)
+https://rmplive.hljtv.com/live/fangzheng.m3u8
+#EXTINF:-1 tvg-name="勃利综合" group-title="地方台",勃利综合 (1080P)
+https://masterpull.hljtv.com/live/6rx9bifO.m3u8
+#EXTINF:-1 tvg-name="来宾新闻" group-title="地方台",来宾新闻 (1080P)
+http://zb.gxlbamc.com:1935/live/xwhc.stream/playlist.m3u8
+#EXTINF:-1 tvg-name="伊春综合" group-title="地方台",伊春综合 (1080P)
+https://rmplive.hljtv.com/live/yichun.m3u8
+#EXTINF:-1 tvg-name="依兰新闻综合" group-title="地方台",依兰新闻综合 (1080P)
+https://rmplive.hljtv.com/live/yilan.m3u8
+#EXTINF:-1 tvg-name="饶河综合" group-title="地方台",饶河综合 (1080P)
+https://masterpull.hljtv.com/live/DokNxER6.m3u8
+#EXTINF:-1 tvg-name="延寿综合" group-title="地方台",延寿综合 (1080P)
+https://masterpull.hljtv.com/live/XBqKssjB.m3u8
+#EXTINF:-1 tvg-name="尚志新闻综合" group-title="地方台",尚志新闻综合 (1080P)
+https://rmplive.hljtv.com/live/shangzhi.m3u8
+#EXTINF:-1 tvg-name="铁力综合" group-title="地方台",铁力综合 (1080P)
+https://masterpull.hljtv.com/live/iUtbDFud.m3u8
+#EXTINF:-1 tvg-name="滦平新闻" group-title="地方台",滦平新闻 (1080P)
+http://jwplay.hebyun.com.cn/live/LPTV001/1500k/tzwj_video.m3u8
+#EXTINF:-1 tvg-name="临邑" group-title="地方台",临邑 (1080P)
+https://blivealone302.litenews.cn/b49/4a67ae841db744c180a3cf4be554fdf7/index.m3u8?t=1797911859&k=d82fd7623ec2bb98c5a21264af87f075
+#EXTINF:-1 tvg-name="巴彦综合" group-title="地方台",巴彦综合 (1080P)
+https://masterpull.hljtv.com/live/vAtZi96R.m3u8
+#EXTINF:-1 tvg-name="富锦综合" group-title="地方台",富锦综合 (1080P)
+https://masterpull.hljtv.com/live/wOBN3GqO.m3u8
+#EXTINF:-1 tvg-name="江津电视台" group-title="地方台",江津电视台 (1080P)
+http://222.179.155.21:1935/ch1.m3u8
+#EXTINF:-1 tvg-name="林口综合" group-title="地方台",林口综合 (1080P)
+https://rmplive.hljtv.com/live/linkou.m3u8
+#EXTINF:-1 tvg-name="潍城" group-title="地方台",潍城 (1080P)
+https://alivealone302.litenews.cn/15/481ce97b425043f9a9d905695b37151f/playlist.m3u8?k=b768e2e85c060d3c9b749bb09c0a1600&t=1797908259
+#EXTINF:-1 tvg-name="临朐综合" group-title="地方台",临朐综合 (1080P)
+https://alivealone302.litenews.cn/205/c1d58ffb763e4ac8968f9f4841891a11/playlist.m3u8?k=3f92f1a97e8996a5dc9bddf70c5d2037&t=1797908259
+#EXTINF:-1 tvg-name="无棣综合" group-title="地方台",无棣综合 (1080P)
+https://alivealone302.litenews.cn/169/8e3dc9f7edaa481eafcc58702359369f/playlist.m3u8?k=488488ffe1765395447784c5e3110dc5&t=1797908259
+#EXTINF:-1 tvg-name="黑河新闻" group-title="地方台",黑河新闻 (1080P)
+https://rmplive.hljtv.com/live/heihe.m3u8
+#EXTINF:-1 tvg-name="通河综合" group-title="地方台",通河综合 (1080P)
+https://masterpull.hljtv.com/live/b71kCDir.m3u8
+#EXTINF:-1 tvg-name="临沭生活" group-title="地方台",临沭生活 (1080P)
+https://alivealone302.litenews.cn/167/fb91283de3bb4a85adfa892ab1e81651/playlist.m3u8?k=ea39ffec2941cd2ad5852a0d39e2db99&t=1797908258
+#EXTINF:-1 tvg-name="通河新闻" group-title="地方台",通河新闻 (1080P)
+https://rmplive.hljtv.com/live/tonghe.m3u8
+#EXTINF:-1 tvg-name="胶州综合" group-title="地方台",胶州综合 (1080P)
+https://alivealone302.litenews.cn/305/6b3c364e18a348ed865f67eaf2cdb724/playlist.m3u8?k=6b81ac3f063fc3d71d953d0acadaab25&t=1797908258
+#EXTINF:-1 tvg-name="乐至综合" group-title="地方台",乐至综合 (1080P)
+http://175.155.106.72:89/live1/live1.m3u8?zsicd
+#EXTINF:-1 tvg-name="驻马店公共" group-title="地方台",驻马店公共 (1080P)
+https://p2hs.vzan.com/slowlive/692736859757132846/live.m3u8
+#EXTINF:-1 tvg-name="即墨综合" group-title="地方台",即墨综合 (1080P)
+https://alivealone302.litenews.cn/221/34e5175319f14defa189f4c61a163025/playlist.m3u8?k=acb353d2a53e7a25d4e099009e392dc5&t=1797908258
+#EXTINF:-1 tvg-name="绥化新闻综合" group-title="地方台",绥化新闻综合 (1080P)
+https://masterpull.hljtv.com/live/v4o2g1hs.m3u8
+#EXTINF:-1 tvg-name="勃利综合频道" group-title="地方台",勃利综合频道 (1080P)
+https://rmplive.hljtv.com/live/boli.m3u8
+#EXTINF:-1 tvg-name="龙口综合" group-title="地方台",龙口综合 (1080P)
+https://alivealone302.litenews.cn/57/93bebbe396ca41a5835484ad8680ebb8/playlist.m3u8?k=38cacfddf298de11f239f5ab5100aab3&t=1797908258
+#EXTINF:-1 tvg-name="大庆新闻" group-title="地方台",大庆新闻 (1080P)
+https://masterpull.hljtv.com/live/4WdrZLCq.m3u8
+#EXTINF:-1 tvg-name="高青影视" group-title="地方台",高青影视 (1080P)
+https://alivealone302.litenews.cn/61/56d09086fb25449cb4eefb24f5042937/playlist.m3u8?k=a29f6bb22ea4bd9fb62f5adaccdf5ea4&t=1797908260
+#EXTINF:-1 tvg-name="龙口生活" group-title="地方台",龙口生活 (1080P)
+https://alivealone302.litenews.cn/57/ea5ff7ade750484db9ebd749015f0bc1/playlist.m3u8?k=d4d49e4061c4166c1887e89d83ccaeb2&t=1797908258
+#EXTINF:-1 tvg-name="济宁公共" group-title="地方台",济宁公共 (1080P)
+https://srs.jnnews.tv/video/JTV-3/index.m3u8
+#EXTINF:-1 tvg-name="无棣综艺" group-title="地方台",无棣综艺 (1080P)
+https://alivealone302.litenews.cn/169/727eebb295c7432985d27449f0b5bafb/playlist.m3u8?k=2fd53f28e7ebec5bfae059433fd4dd29&t=1797908259
+#EXTINF:-1 tvg-name="沂源综合" group-title="地方台",沂源综合 (1080P)
+https://alivealone302.litenews.cn/203/5a80a9bca88d4ee5bc1bb6bfa57cbbc6/playlist.m3u8?k=4b1c747dc380b07ef003469603ee776c&t=1797908260
+#EXTINF:-1 tvg-name="环翠TV" group-title="地方台",环翠TV (1080P)
+https://alivealone302.litenews.cn/213/e20439efbe4e4291a3a4fa2a1c9caecc/playlist.m3u8?k=722a129af3df8fbcb13faab574782438&t=1797908259
+#EXTINF:-1 tvg-name="古浪综合" group-title="地方台",古浪综合 (1080P)
+https://play.kankanlive.com/live/1711282408137964.m3u8
+#EXTINF:-1 tvg-name="陇西" group-title="地方台",陇西 (1080P)
+https://play.kankanlive.com/live/1733904632183369.m3u8
+#EXTINF:-1 tvg-name="安徽导视" group-title="地方台",安徽导视 (1080P)
+http://dspdhls.appcoo.com:8888/live/dspd/index.m3u8
+#EXTINF:-1 tvg-name="张掖综合" group-title="地方台",张掖综合 (1080P)
+http://play.kankanlive.com/live/1720583434627241.m3u8
+#EXTINF:-1 tvg-name="莱阳民生" group-title="地方台",莱阳民生 (1080P)
+https://alivealone302.litenews.cn/241/e93d2d2f2cd84b7789c6f7f37670180a/playlist.m3u8?k=52d1bb42aed6bdd29cc7b2154ce3d9d7&t=1797908258
+#EXTINF:-1 tvg-name="河南电视剧" group-title="地方台",河南电视剧 (1080P)
+http://39.165.39.49:19901/tsfile/live/1111_1.m3u8
+#EXTINF:-1 tvg-name="河南法治" group-title="地方台",河南法治 (1080P)
+http://39.165.39.49:19901/tsfile/live/1110_1.m3u8
+#EXTINF:-1 tvg-name="河南民生" group-title="地方台",河南民生 (1080P)
+http://39.165.39.49:19901/tsfile/live/1109_1.m3u8
+#EXTINF:-1 tvg-name="河南都市" group-title="地方台",河南都市 (1080P)
+http://39.165.39.49:19901/tsfile/live/1106_1.m3u8
+#EXTINF:-1 tvg-name="河南新闻" group-title="地方台",河南新闻 (1080P)
+http://39.165.39.49:19901/tsfile/live/1112_1.m3u8
+#EXTINF:-1 tvg-name="河南卫视" group-title="地方台",河南卫视 (1080P)
+http://39.165.39.49:19901/tsfile/live/1105_1.m3u8
+#EXTINF:-1 tvg-name="广安公共" group-title="地方台",广安公共 (1080P)
+http://live1.gatv.com.cn:85/live/GGPD.m3u8
 #EXTINF:-1 tvg-name="万州三峡移民" group-title="地方台",万州三峡移民 (1080P)
 http://123.146.162.24:8017/c2F0hmi/1000/live.m3u8
 #EXTINF:-1 tvg-name="万荣综合" group-title="地方台",万荣综合 (1080P)
 http://60.222.246.220:19433/hls1.m3u8
-#EXTINF:-1 tvg-name="上海教育" group-title="地方台",上海教育 (1080P)
-https://live.264788.xyz/channel/shanghaijiaoyu?streamid=b02bea090da12acecb8361a581676210&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
-#EXTINF:-1 tvg-name="上海新闻综合" group-title="地方台",上海新闻综合 (1080P)
-https://live.264788.xyz/channel/shanghaixinwenzonghe?streamid=6f4b191d0930fafab8274665578e1df8&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
-#EXTINF:-1 tvg-name="上海都市" group-title="地方台",上海都市 (1080P)
-https://live.264788.xyz/channel/shanghaidushi?streamid=04d627efc64630bba0d2507513583a6f&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
 #EXTINF:-1 tvg-name="上虞文化影院" group-title="地方台",上虞文化影院 (1080P)
 http://l.cztvcloud.com/channels/lantian/SXshangyu2/720p.m3u8
 #EXTINF:-1 tvg-name="上虞新商都" group-title="地方台",上虞新商都 (1080P)
@@ -20,22 +434,12 @@ http://l.cztvcloud.com/channels/lantian/SXshangyu3/720p.m3u8
 http://l.cztvcloud.com/channels/lantian/SXshangyu1/720p.m3u8?zzhed
 #EXTINF:-1 tvg-name="上街电视台" group-title="地方台",上街电视台 (1080P)
 http://tvpull.dxhmt.cn:9081/tv/10106-1.m3u8
-#EXTINF:-1 tvg-name="东方影视" group-title="地方台",东方影视 (1080P)
-https://live.264788.xyz/channel/dongfangyingshi?streamid=6b0126f9b7bc4f48ba696eec5680e906&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
-#EXTINF:-1 tvg-name="东方购物" group-title="地方台",东方购物 (1080P)
-https://live.264788.xyz/channel/dongfanggouwu?streamid=eeaff1cd39e54df91b0c78a39177c49a&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
 #EXTINF:-1 tvg-name="中国蓝新闻" group-title="地方台",中国蓝新闻 (1080P)
 http://ali-m-l.cztv.com/channels/lantian/channel009/1080p.m3u8
-#EXTINF:-1 tvg-name="之江纪录" group-title="地方台",之江纪录 (1080P)
-https://ali-m-l.cztv.com/channels/lantian/channel012/1080p.m3u8
-#EXTINF:-1 tvg-name="乐至综合" group-title="地方台",乐至综合 (1080P)
-http://175.155.106.72:89/live1/live1.m3u8?zsicd
 #EXTINF:-1 tvg-name="云霄综合" group-title="地方台",云霄综合 (1080P)
 https://live.zzyxxw.com:2443/live/xwzh.m3u8
 #EXTINF:-1 tvg-name="互扇巴掌大赛「其他」" group-title="地方台",互扇巴掌大赛「其他」 (1080P)
 http://tv.zimtv.cn/tv/player/api/huya.php?id=20072873
-#EXTINF:-1 tvg-name="五星体育" group-title="地方台",五星体育 (1080P)
-https://live.264788.xyz/channel/wuxingtiyu?streamid=86a2efa09c42c8f425082fc405958019&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
 #EXTINF:-1 tvg-name="井研综合" group-title="地方台",井研综合 (1080P)
 http://tvfile.jyrmt.cn/nmip-media/channellive/channel104452/playlist.m3u8
 #EXTINF:-1 tvg-name="任丘综合" group-title="地方台",任丘综合 (1080P)
@@ -50,12 +454,8 @@ http://l.cztvcloud.com/channels/lantian/SXyuhang3/720p.m3u8
 http://l.cztvcloud.com/channels/lantian/SXyuhang1/720p.m3u8
 #EXTINF:-1 tvg-name="兴隆综合" group-title="地方台",兴隆综合 (1080P)
 https://jwcdnqx.hebyun.com.cn/live/xlzh/1500k/tzwj_video.m3u8
-#EXTINF:-1 tvg-name="兵器科技" group-title="地方台",兵器科技 (1080P)
-https://live.264788.xyz/channel/bingqikeji?streamid=530cb4e58bbc48b7fc26f5e0a2e47966&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
 #EXTINF:-1 tvg-name="兵团八师石河子新闻综合" group-title="地方台",兵团八师石河子新闻综合 (1080P)
 http://124.88.144.73:1935/live/xwzh/playlist.m3u8?zxinjd
-#EXTINF:-1 tvg-name="南国都市" group-title="地方台",南国都市 (1080P)
-http://tencentplay.gztv.com/live/nanguodushi.m3u8?txSecret=140110ae3d6c936a77f94c4f4d85b0d3&txTime=18d57929bd4
 #EXTINF:-1 tvg-name="名山综合" group-title="地方台",名山综合 (1080P)
 https://m3u8channel-bx.yunxya.com/nmip-media/channellive/channel104666/playlist.m3u8
 #EXTINF:-1 tvg-name="嘉兴新闻综合" group-title="地方台",嘉兴新闻综合 (1080P)
@@ -66,12 +466,6 @@ http://www.guzhenm.com:7001/hls/hd-live.m3u8
 https://play.kankanlive.com/live/1656487214793905.m3u8
 #EXTINF:-1 tvg-name="夹江新闻综合" group-title="地方台",夹江新闻综合 (1080P)
 http://tvfile.jjrm.org.cn/nmip-media/channellive/channel106282/playlist.m3u8?zsicd
-#EXTINF:-1 tvg-name="安徽导视" group-title="地方台",安徽导视 (1080P)
-http://dspdhls.appcoo.com:8888/live/dspd/index.m3u8
-#EXTINF:-1 tvg-name="广安公共" group-title="地方台",广安公共 (1080P)
-http://live1.gatv.com.cn:85/live/GGPD.m3u8
-#EXTINF:-1 tvg-name="广德生活" group-title="地方台",广德生活 (1080P)
-https://live.gdtv.ah.cn/live/newsTV.m3u8
 #EXTINF:-1 tvg-name="广西国际" group-title="地方台",广西国际 (1080P)
 https://hlscdn.liangtv.cn/live/0234c48e0bc24fe1b41b9999a253e581/1075ee38e04f490690f6a36a16e09c79.m3u8
 #EXTINF:-1 tvg-name="庆元新闻综合" group-title="地方台",庆元新闻综合 (1080P)
@@ -88,16 +482,12 @@ http://l.cztvcloud.com/channels/lantian/SXxinchang2/720p.m3u8
 http://tvpull.dxhmt.cn:9081/tv/11329-1.m3u8?zhend
 #EXTINF:-1 tvg-name="新闻综合" group-title="地方台",新闻综合 (1080P)
 https://m3u8channel.yunxya.com/nmip-media/channellive/channel100028/playlist.m3u8
-#EXTINF:-1 tvg-name="旺苍新闻综合" group-title="地方台",旺苍新闻综合 (1080P)
-http://channel.wcrmt.cn:80/nmip-media/channellive/channel105268/playlist.m3u8
 #EXTINF:-1 tvg-name="来宾综合" group-title="地方台",来宾综合 (1080P)
 http://zb.gxlbamc.com:1935/live/lbzh.stream/playlist.m3u8
 #EXTINF:-1 tvg-name="松潘新闻综合" group-title="地方台",松潘新闻综合 (1080P)
 http://live.spccmc.com:90/live/spxwzh.m3u8
 #EXTINF:-1 tvg-name="松阳综合" group-title="地方台",松阳综合 (1080P)
 http://l.cztvcloud.com/channels/lantian/SXsongyang1/720p.m3u8
-#EXTINF:-1 tvg-name="梨园" group-title="地方台",梨园 (1080P)
-https://dxtx.hntv.tv/live/lypd.m3u8?txSecret=10c771842a0be59e8b575d765173ec96&txTime=7B923E0A&wsSecret=41543190cdf375f1c73207222bb96542&wsTime=1769313549
 #EXTINF:-1 tvg-name="武术世界" group-title="地方台",武术世界 (1080P)
 https://tv1288.xyz/hntv.php?id=wspd
 #EXTINF:-1 tvg-name="永嘉新闻综合" group-title="地方台",永嘉新闻综合 (1080P)
@@ -106,34 +496,16 @@ http://l.cztvcloud.com/channels/lantian/SXyongjia1/720p.m3u8
 http://tvpull.dxhmt.cn:9081/tv/11481-1.m3u8
 #EXTINF:-1 tvg-name="河南公共" group-title="地方台",河南公共 (1080P)
 https://tv1288.xyz/hntv.php?id=hngg
-#EXTINF:-1 tvg-name="河南新闻" group-title="地方台",河南新闻 (1080P)
-https://tv1288.xyz/hntv.php?id=hnxw
 #EXTINF:-1 tvg-name="河南梨园" group-title="地方台",河南梨园 (1080P)
 https://tv1288.xyz/hntv.php?id=hnly
-#EXTINF:-1 tvg-name="河南民生" group-title="地方台",河南民生 (1080P)
-https://tv1288.xyz/hntv.php?id=hnms
-#EXTINF:-1 tvg-name="河南电视剧" group-title="地方台",河南电视剧 (1080P)
-https://tv1288.xyz/hntv.php?id=hndsj
-#EXTINF:-1 tvg-name="泸县新闻综合" group-title="地方台",泸县新闻综合 (1080P)
-http://lxfile.lxxcb.cn:80/nmip-media/channellive/channel103799/playlist.m3u8
 #EXTINF:-1 tvg-name="济源新闻综合" group-title="地方台",济源新闻综合 (1080P)
 https://tv1288.xyz/hntv.php?id=jy1
-#EXTINF:-1 tvg-name="浙江公共新闻" group-title="地方台",浙江公共新闻 (1080P)
-http://ali-m-l.cztv.com/channels/lantian/channel07/1080p.m3u8
-#EXTINF:-1 tvg-name="浙江国际" group-title="地方台",浙江国际 (1080P)
-http://ali-m-l.cztv.com/channels/lantian/channel010/1080p.m3u8
-#EXTINF:-1 tvg-name="浙江少儿" group-title="地方台",浙江少儿 (1080P)
-https://ali-m-l.cztv.com/channels/lantian/channel008/1080p.m3u8?
 #EXTINF:-1 tvg-name="浙江教科" group-title="地方台",浙江教科 (1080P)
 http://ali-m-l.cztv.com/channels/lantian/channel004/1080p.m3u8
-#EXTINF:-1 tvg-name="浙江教科影视" group-title="地方台",浙江教科影视 (1080P)
-https://ali-m-l.cztv.com/channels/lantian/channel004/1080p.m3u8
 #EXTINF:-1 tvg-name="浙江新闻" group-title="地方台",浙江新闻 (1080P)
 https://ali-m-l.cztv.com/channels/lantian/channel007/1080p.m3u8?
 #EXTINF:-1 tvg-name="浙江民生" group-title="地方台",浙江民生 (1080P)
 http://ali-m-l.cztv.com/channels/lantian/channel06/1080p.m3u8
-#EXTINF:-1 tvg-name="浙江民生休闲" group-title="地方台",浙江民生休闲 (1080P)
-https://ali-m-l.cztv.com/channels/lantian/channel006/1080p.m3u8
 #EXTINF:-1 tvg-name="浙江经济" group-title="地方台",浙江经济 (1080P)
 http://ali-m-l.cztv.com/channels/lantian/channel003/1080p.m3u8
 #EXTINF:-1 tvg-name="浙江经济生活" group-title="地方台",浙江经济生活 (1080P)
@@ -142,20 +514,14 @@ http://ali-m-l.cztv.com/channels/lantian/channel03/1080p.m3u8
 http://l.cztvcloud.com/channels/lantian/SXsuichang1/720p.m3u8
 #EXTINF:-1 tvg-name="浙江钱江" group-title="地方台",浙江钱江 (1080P)
 https://ali-m-l.cztv.com/channels/lantian/channel002/1080p.m3u8?
-#EXTINF:-1 tvg-name="浙江钱江都市" group-title="地方台",浙江钱江都市 (1080P)
-https://ali-m-l.cztv.com/channels/lantian/channel002/1080p.m3u8
 #EXTINF:-1 tvg-name="浙江钱江频道" group-title="地方台",浙江钱江频道 (1080P)
 http://ali-m-l.cztv.com/channels/lantian/channel02/1080p.m3u8
 #EXTINF:-1 tvg-name="清河经济综艺" group-title="地方台",清河经济综艺 (1080P)
 https://jwcdnqx.hebyun.com.cn/live/qinghe1/1500k/tzwj_video.m3u8
-#EXTINF:-1 tvg-name="滦平新闻" group-title="地方台",滦平新闻 (1080P)
-http://jwplay.hebyun.com.cn/live/LPTV001/1500k/tzwj_video.m3u8
 #EXTINF:-1 tvg-name="滨海新闻综合" group-title="地方台",滨海新闻综合 (1080P)
 http://traffic.jbh.tjbh.com/live/bhtv10/playlist.m3u8
 #EXTINF:-1 tvg-name="玛纳斯综合" group-title="地方台",玛纳斯综合 (1080P)
 http://218.84.127.245:1026/hls/main1/playlist.m3u8?zxinjd,
-#EXTINF:-1 tvg-name="璧山综合" group-title="地方台",璧山综合 (1080P)
-http://222.179.42.129:8181/hls1.m3u8
 #EXTINF:-1 tvg-name="番禺综合" group-title="地方台",番禺综合 (1080P)
 http://video.epaper.pybtv.cn:8080/live/rtmp_live_demo.flv
 #EXTINF:-1 tvg-name="祁门综合" group-title="地方台",祁门综合 (1080P)
@@ -164,12 +530,6 @@ http://zbbf2.ahbztv.com/live/416.m3u8?zanhd
 http://live.zohi.tv/video/s10001-fztv-4/index.m3u8
 #EXTINF:-1 tvg-name="福州生活" group-title="地方台",福州生活 (1080P)
 http://live.zohi.tv:80/video/s10001-fztv-3/index.m3u8
-#EXTINF:-1 tvg-name="福建公共" group-title="地方台",福建公共 (1080P)
-https://live.264788.xyz/channel/fujianxiangcungonggong?streamid=1cf7fc3a8f6d160c33b43c2f9507a0cc&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
-#EXTINF:-1 tvg-name="福建旅游" group-title="地方台",福建旅游 (1080P)
-https://live.264788.xyz/channel/fujianlvyou?streamid=8f26765ebf367079cef58c6b7752da1e&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
-#EXTINF:-1 tvg-name="第一财经" group-title="地方台",第一财经 (1080P)
-https://live.264788.xyz/channel/diyicaijing?streamid=50d4da670b986b3815f3797d1ffe0c6e&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
 #EXTINF:-1 tvg-name="苍南新闻综合" group-title="地方台",苍南新闻综合 (1080P)
 https://l.cztvcloud.com/channels/lantian/SXcangnan1/720p.m3u8
 #EXTINF:-1 tvg-name="苏州新闻综合" group-title="地方台",苏州新闻综合 (1080P)
@@ -190,14 +550,10 @@ http://l.cztvcloud.com/channels/lantian/SXqujiang1/720p.m3u8?zzhed
 https://tv1288.xyz/hntv.php?id=xc1
 #EXTINF:-1 tvg-name="诸暨新闻综合" group-title="地方台",诸暨新闻综合 (1080P)
 http://l.cztvcloud.com/channels/lantian/SXzhuji3/720p.m3u8?zzhed
-#EXTINF:-1 tvg-name="象山综合" group-title="地方台",象山综合 (1080P)
-http://play-sh13.quklive.com/live/1702360350551252.m3u8?auth_key=2037107484-800189c57a5a44d3b823b60cf84f6756-0-a6f6828a62d5c167cff5e68735fa0d39
 #EXTINF:-1 tvg-name="迁西综合" group-title="地方台",迁西综合 (1080P)
 https://jwcdnqx.hebyun.com.cn/live/qxzhpd/1500k/tzwj_video.m3u8
 #EXTINF:-1 tvg-name="遂昌综合" group-title="地方台",遂昌综合 (1080P)
 http://l.cztvcloud.com/channels/lantian/SXsuichang1/720p.m3u8?zzhed
-#EXTINF:-1 tvg-name="邯郸公共" group-title="地方台",邯郸公共 (1080P)
-https://jwcdnqx.hebyun.com.cn/live/hdgg/1500k/tzwj_video.m3u8
 #EXTINF:-1 tvg-name="邯郸新闻" group-title="地方台",邯郸新闻 (1080P)
 https://jwcdnqx.hebyun.com.cn/live/hdxwzh/1500k/tzwj_video.m3u8
 #EXTINF:-1 tvg-name="邯郸科教" group-title="地方台",邯郸科教 (1080P)
@@ -218,14 +574,172 @@ https://play.yunxya.com/channellive/xinwen.m3u8
 http://qcfile.qcrmt.com/nmip-media/channellive/channel100933/playlist.m3u8
 #EXTINF:-1 tvg-name="青田电视台" group-title="地方台",青田电视台 (1080P)
 http://l.cztvcloud.com/channels/lantian/SXqingtian1/720p.m3u8
-#EXTINF:-1 tvg-name="风云剧场" group-title="地方台",风云剧场 (1080P)
-https://live.264788.xyz/channel/fengyunjuchang?streamid=31e7b5b7032d25dd215a4069cdee1a48&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
 #EXTINF:-1 tvg-name="龙泉新闻综合" group-title="地方台",龙泉新闻综合 (1080P)
 http://l.cztvcloud.com/channels/lantian/SXlongquan1/720p.m3u8
+#EXTINF:-1 tvg-name="丰城" group-title="地方台",丰城 (1080P)
+http://play-sh13.quklive.com/live/1753663315049013.m3u8?auth_key=2079618218-43a81f8882264506923871b82faf8326-0-1b2ac19fffa1a603da6cb6e67161ac25
+#EXTINF:-1 tvg-name="瑞安" group-title="地方台",瑞安 (1080P)
+http://play-sh-21.quklive.com/live/1681269183807252.m3u8?auth_key=2033114999-67ff99bfbe1b4577b013750618ffce6b-0-454401c27452e83159ca9466ef742db2
+#EXTINF:-1 tvg-name="马鞍山综合" group-title="地方台",马鞍山综合 (1080P)
+https://live.masbcx.cn/37da93f77452420d8990a9e91d865b81/94a165a5a7104676b7c68e39b4917d20.m3u8?auth_key=2334657789-9dd6b0079eb842f3a29bba1254dfedc3-0-2175f4b991c6e69d890d998237654a14
+#EXTINF:-1 tvg-name="马鞍山科教" group-title="地方台",马鞍山科教 (1080P)
+https://live.masbcx.cn/fe60c7f6a746404590186208394ceb43/935bce782af148c18a8048eabb0d7afa.m3u8?auth_key=2334657804-859d6a4ae6094480b20ff635612cd14d-0-8151ea4280c5f6a71fad438456ffa6df
+#EXTINF:-1 tvg-name="仁寿" group-title="地方台",仁寿 (1080P)
+https://play.scrstv.com.cn/TV/xwzh.m3u8?auth_key=1724660870-0-0-a245e661caf0188f84e8e486754a80ce
+#EXTINF:-1 tvg-name="筠连综合" group-title="地方台",筠连综合 (1080P)
+https://play.dameijunlian.cn/live/10004131.m3u8?auth_key=1783733887-0-0-a1440d3435267d785dcbbe1629a42558
+#EXTINF:-1 tvg-name="广州南国都市" group-title="地方台",广州南国都市 (1080P)
+https://tencentplay.gztv.com/live/nanguodushi.m3u8?txSecret=550af55c0ea34ce492748481415b6dfa&txTime=1903e7b17de
+#EXTINF:-1 tvg-name="广州南国都市4k" group-title="地方台",广州南国都市4k (1080P)
+https://tencentplay.gztv.com/live/nanguodushi.m3u8?txSecret=babbcbacdbcf13a3311a264e4dd66b8d&txTime=191b60b41a7
+#EXTINF:-1 tvg-name="南国都市" group-title="地方台",南国都市 (1080P)
+https://tencentplay.gztv.com/live/nanguodushi.m3u8?txSecret=550af55c0ea34ce492748481415b6dfa&txTime=1903e7b17de
+#EXTINF:-1 tvg-name="上海教育" group-title="地方台",上海教育 (1080P)
+https://live.264788.xyz/channel/shanghaijiaoyu?streamid=b02bea090da12acecb8361a581676210&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
+#EXTINF:-1 tvg-name="上海新闻综合" group-title="地方台",上海新闻综合 (1080P)
+https://live.264788.xyz/channel/shanghaixinwenzonghe?streamid=6f4b191d0930fafab8274665578e1df8&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
+#EXTINF:-1 tvg-name="上海都市" group-title="地方台",上海都市 (1080P)
+https://live.264788.xyz/channel/shanghaidushi?streamid=04d627efc64630bba0d2507513583a6f&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
+#EXTINF:-1 tvg-name="东方影视" group-title="地方台",东方影视 (1080P)
+https://live.264788.xyz/channel/dongfangyingshi?streamid=6b0126f9b7bc4f48ba696eec5680e906&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
+#EXTINF:-1 tvg-name="东方购物" group-title="地方台",东方购物 (1080P)
+https://live.264788.xyz/channel/dongfanggouwu?streamid=eeaff1cd39e54df91b0c78a39177c49a&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
+#EXTINF:-1 tvg-name="五星体育" group-title="地方台",五星体育 (1080P)
+https://live.264788.xyz/channel/wuxingtiyu?streamid=86a2efa09c42c8f425082fc405958019&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
+#EXTINF:-1 tvg-name="兵器科技" group-title="地方台",兵器科技 (1080P)
+https://live.264788.xyz/channel/bingqikeji?streamid=530cb4e58bbc48b7fc26f5e0a2e47966&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
+#EXTINF:-1 tvg-name="梨园" group-title="地方台",梨园 (1080P)
+https://dxtx.hntv.tv/live/lypd.m3u8?txSecret=10c771842a0be59e8b575d765173ec96&txTime=7B923E0A&wsSecret=41543190cdf375f1c73207222bb96542&wsTime=1769313549
+#EXTINF:-1 tvg-name="福建公共" group-title="地方台",福建公共 (1080P)
+https://live.264788.xyz/channel/fujianxiangcungonggong?streamid=1cf7fc3a8f6d160c33b43c2f9507a0cc&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
+#EXTINF:-1 tvg-name="福建旅游" group-title="地方台",福建旅游 (1080P)
+https://live.264788.xyz/channel/fujianlvyou?streamid=8f26765ebf367079cef58c6b7752da1e&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
+#EXTINF:-1 tvg-name="第一财经" group-title="地方台",第一财经 (1080P)
+https://live.264788.xyz/channel/diyicaijing?streamid=50d4da670b986b3815f3797d1ffe0c6e&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
+#EXTINF:-1 tvg-name="象山综合" group-title="地方台",象山综合 (1080P)
+http://play-sh13.quklive.com/live/1702360350551252.m3u8?auth_key=2037107484-800189c57a5a44d3b823b60cf84f6756-0-a6f6828a62d5c167cff5e68735fa0d39
+#EXTINF:-1 tvg-name="风云剧场" group-title="地方台",风云剧场 (1080P)
+https://live.264788.xyz/channel/fengyunjuchang?streamid=31e7b5b7032d25dd215a4069cdee1a48&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
 #EXTINF:-1 tvg-name="太谷新闻综合" group-title="地方台",太谷新闻综合 (720P)
 https://p2.vzan.com/slowlive/596867413819827251/live.m3u8?zbid=1725814272&amp;amp;tpid=1516989100&amp;amp;type=0
+#EXTINF:-1 tvg-name="绍兴文化影院" group-title="地方台",绍兴文化影院 (720P)
+http://live.shaoxing.com.cn/video/s10001-sxtv3/index.m3u8?zzhed
+#EXTINF:-1 tvg-name="嵊州新闻综合" group-title="地方台",嵊州新闻综合 (720P)
+http://l.cztvcloud.com/channels/lantian/SXshengzhou1/720p.m3u8
+#EXTINF:-1 tvg-name="绍兴新闻综合" group-title="地方台",绍兴新闻综合 (720P)
+http://live.shaoxing.com.cn/video/s10001-sxhb/index.m3u8?zzhed
+#EXTINF:-1 tvg-name="龙游生活" group-title="地方台",龙游生活 (720P)
+http://l.cztvcloud.com/channels/lantian/SXlongyou2/720p.m3u8
+#EXTINF:-1 tvg-name="缙云" group-title="地方台",缙云 (720P)
+http://l.cztvcloud.com/channels/lantian/SXjinyun1/720p.m3u8?zzhed
+#EXTINF:-1 tvg-name="东莞生活资讯" group-title="地方台",东莞生活资讯 (720P)
+https://stream.sun0769.com/dgrtv1/mp4tv1_1500/index.m3u8
+#EXTINF:-1 tvg-name="绍兴公共频道" group-title="地方台",绍兴公共频道 (720P)
+http://live.shaoxing.com.cn/video/s10001-sxtv2/index.m3u8?zzhed
+#EXTINF:-1 tvg-name="博山新闻" group-title="地方台",博山新闻 (720P)
+https://alivealone302.litenews.cn/17/4fd1c42305974bb2a98047a2bfef1d16/playlist.m3u8?k=f43a899a6efc54000ccbef9075d5258b&t=1797908259
+#EXTINF:-1 tvg-name="莘县综合" group-title="地方台",莘县综合 (720P)
+https://alivealone302.litenews.cn/183/53554bd5b3d6423285bdfcf509bb5eff/playlist.m3u8?k=033ac7517368aede50de711e03b91718&t=1797908260
+#EXTINF:-1 tvg-name="宁阳2" group-title="地方台",宁阳2 (720P)
+https://alivealone302.litenews.cn/123/1c9fe1197fbc402ebdb9e592269594eb/playlist.m3u8?k=407145faf467418c5788da6ca97d1301&t=1797908260
+#EXTINF:-1 tvg-name="云和" group-title="地方台",云和 (720P)
+http://l.cztvcloud.com/channels/lantian/SXyunhe1/720p.m3u8
+#EXTINF:-1 tvg-name="会东" group-title="地方台",会东 (720P)
+http://exfile.schdxww.com/nmip-media/channellive/channel100055/playlist.m3u8
+#EXTINF:-1 tvg-name="南宁文旅HD" group-title="地方台",南宁文旅HD (720P)
+http://hls.nntv.cn/nnlive/WLSH_24.m3u8
+#EXTINF:-1 tvg-name="奎文" group-title="地方台",奎文 (720P)
+https://alivealone302.litenews.cn/127/202304_1651887503323631616/playlist.m3u8?k=7e6dbd629241466ee57385e23d0d1ad2&t=1797908259
+#EXTINF:-1 tvg-name="栖霞综合" group-title="地方台",栖霞综合 (720P)
+https://alivealone302.litenews.cn/165/e08af6910a754af3a729f97b90d13d89/playlist.m3u8?k=e0436eda83a8c0fde1323bfc6d3ade6f&t=1797908258
+#EXTINF:-1 tvg-name="珙县综合" group-title="地方台",珙县综合 (720P)
+http://m3u8.chuanqigongxian.cn/nmip-media/channellive/channel100449/playlist.m3u8
+#EXTINF:-1 tvg-name="东莞综合" group-title="地方台",东莞综合 (720P)
+https://stream.sun0769.com/dgrtv1/mp4tv1_1500/index.m3u8
+#EXTINF:-1 tvg-name="阳信综合" group-title="地方台",阳信综合 (720P)
+https://alivealone302.litenews.cn/217/0fd0b63328dd44bfaeb8cbeda0f4f9ed/playlist.m3u8?k=c91f76407c090338f1a1263aa1144c20&t=1797908259
+#EXTINF:-1 tvg-name="海宁" group-title="地方台",海宁 (720P)
+https://p2hs.vzan.com/slowlive/317913155078575177/live.m3u8
+#EXTINF:-1 tvg-name="海阳综合" group-title="地方台",海阳综合 (720P)
+https://blivealone302.litenews.cn/b255/c67ee0d48a584f9f8dab1f5ee174591b/index.m3u8?t=1797911858&k=4313f63f9d4c318802f8ad89dd40eaff
+#EXTINF:-1 tvg-name="昌黎" group-title="地方台",昌黎 (720P)
+https://jwcdnqx.hebyun.com.cn/live/clzhpd/1500k/tzwj_video.m3u8
+#EXTINF:-1 tvg-name="章丘公共" group-title="地方台",章丘公共 (720P)
+https://alivealone302.litenews.cn/195/1734a6535af5487a842d1bfeb8efcb0c/playlist.m3u8?k=13b359c6da4581d3449b9fdcbaff4787&t=1797908258
+#EXTINF:-1 tvg-name="菏泽1" group-title="地方台",菏泽1 (720P)
+http://live.hznet.tv:1935/live/live1/500K/tzwj_video.m3u8
+#EXTINF:-1 tvg-name="章丘综合" group-title="地方台",章丘综合 (720P)
+https://alivealone302.litenews.cn/195/d69e5146a9154e3fb6e8228b0dd4da4d/playlist.m3u8?k=41263bb0e2c74bf720ecf6a2753d63f1&t=1797908258
+#EXTINF:-1 tvg-name="栖霞苹果" group-title="地方台",栖霞苹果 (720P)
+https://alivealone302.litenews.cn/165/8d914d1f984a4b11af6e798f8456b501/playlist.m3u8?k=acc7262d75066531717e40d5c205e6d3&t=1797908258
+#EXTINF:-1 tvg-name="宁阳1" group-title="地方台",宁阳1 (720P)
+https://alivealone302.litenews.cn/123/bb0535194dad44bc95eb2e53b1711aeb/playlist.m3u8?k=f2bb7bcc314d8b2a51f7c1d69cd6240c&t=1797908260
+#EXTINF:-1 tvg-name="营山电视台" group-title="地方台",营山电视台 (720P)
+http://file.ysxtv.cn/cms/videos/nmip-media/channellive/channel4/playlist.m3u8
+#EXTINF:-1 tvg-name="天全新闻频道" group-title="地方台",天全新闻频道 (720P)
+https://m3u8channel-tq.yunxya.com/nmip-media/channellive/channel100634/playlist.m3u8
+#EXTINF:-1 tvg-name="龙游新闻" group-title="地方台",龙游新闻 (720P)
+https://l.cztvcloud.com/channels/lantian/SXlongyou1/720p.m3u8
+#EXTINF:-1 tvg-name="商河综合" group-title="地方台",商河综合 (720P)
+https://alivealone302.litenews.cn/261/66867590127349f3bc7f908199cbbf40/playlist.m3u8?k=ed3c86cac03e3240418ff3f40407844c&t=1797908258
+#EXTINF:-1 tvg-name="南宁综合" group-title="地方台",南宁综合 (720P)
+http://hls.nntv.cn/nnlive/XWZH_24.m3u8
+#EXTINF:-1 tvg-name="汉源" group-title="地方台",汉源 (720P)
+https://m3u8channel-hy.yunxya.com/nmip-media/channellive/channel104355/playlist.m3u8
+#EXTINF:-1 tvg-name="徐水" group-title="地方台",徐水 (720P)
+https://jwcdnqx.hebyun.com.cn/live/jiyunxushui123/1500k/tzwj_video.m3u8
+#EXTINF:-1 tvg-name="邢台综合" group-title="地方台",邢台综合 (720P)
+https://jwplay.hebyun.com.cn:443/live/xtsrmtzs/1500k/tzwj_video.m3u8
+#EXTINF:-1 tvg-name="甘孜" group-title="地方台",甘孜 (720P)
+https://m3u8channel.ganzitv.com/nmip-media/channellive/channel1/playlist.m3u8
+#EXTINF:-1 tvg-name="邢台生活" group-title="地方台",邢台生活 (720P)
+https://jwcdnqx.hebyun.com.cn/live/xtcsshpd/1500k/tzwj_video.m3u8
+#EXTINF:-1 tvg-name="平泉" group-title="地方台",平泉 (720P)
+https://jwcdnqx.hebyun.com.cn/live/pqzh/1500k/tzwj_video.m3u8
+#EXTINF:-1 tvg-name="七台河新闻" group-title="地方台",七台河新闻 (720P)
+https://rmplive.hljtv.com/live/qitaihe.m3u8
+#EXTINF:-1 tvg-name="肃宁" group-title="地方台",肃宁 (720P)
+http://jwplay.hebyun.com.cn/live/sndst01/1500k/tzwj_video.m3u8
+#EXTINF:-1 tvg-name="曲阜新闻" group-title="地方台",曲阜新闻 (720P)
+https://alivealone302.litenews.cn/13/6f263dfd0b8743d088dbf96c0a927a1a/playlist.m3u8?k=29d984dad6f5a6b10d48f6820ed8b67b&t=1797908258
+#EXTINF:-1 tvg-name="肇东综合" group-title="地方台",肇东综合 (720P)
+https://rmplive.hljtv.com/live/zhaodong.m3u8
+#EXTINF:-1 tvg-name="渠县" group-title="地方台",渠县 (720P)
+http://183.222.248.153:81/hls/cfp2p8m3.m3u8
+#EXTINF:-1 tvg-name="绥芬河综合" group-title="地方台",绥芬河综合 (720P)
+https://rmplive.hljtv.com/live/suifenhe.m3u8
+#EXTINF:-1 tvg-name="商河影视" group-title="地方台",商河影视 (720P)
+https://alivealone302.litenews.cn/261/18aef04fdb68469da1c11028d80b69c8/playlist.m3u8?k=cc0fd02d886086706cf3170addc0d833&t=1797908258
+#EXTINF:-1 tvg-name="南宁新闻HD" group-title="地方台",南宁新闻HD (720P)
+https://hls.nntv.cn/nnlive/XWZH_24.m3u8
 #EXTINF:-1 tvg-name="七台河新闻综合" group-title="地方台",七台河新闻综合 (720P)
-http://live.qthnews.org.cn:1935/live/live1/800k/tzwj_video.m3u8
+https://masterpull.hljtv.com/live/9FZ7k2XF.m3u8
+#EXTINF:-1 tvg-name="博山图文" group-title="地方台",博山图文 (720P)
+https://alivealone302.litenews.cn/17/7ea8010d70524912b41c92aaa5318ea9/playlist.m3u8?k=3ac9f958d6b4c71c65955f61340fd13a&t=1797908260
+#EXTINF:-1 tvg-name="依安综合" group-title="地方台",依安综合 (720P)
+https://masterpull.hljtv.com/live/4hhgo1mX.m3u8
+#EXTINF:-1 tvg-name="海宁生活" group-title="地方台",海宁生活 (720P)
+https://p2hs.vzan.com/slowlive/140655701702632623/live.m3u8
+#EXTINF:-1 tvg-name="济宁生活" group-title="地方台",济宁生活 (720P)
+https://srs.jnnews.tv/video/JTV-2/index.m3u8
+#EXTINF:-1 tvg-name="南溪" group-title="地方台",南溪 (720P)
+https://p2hs.vzan.com/slowlive/371673471833525863/live.m3u8
+#EXTINF:-1 tvg-name="阆中" group-title="地方台",阆中 (720P)
+https://p2hs.vzan.com/slowlive/798833473879633259/live.m3u8
+#EXTINF:-1 tvg-name="南宁文旅" group-title="地方台",南宁文旅 (720P)
+https://hls.nntv.cn/nnlive/WLSH_24.m3u8
+#EXTINF:-1 tvg-name="菏泽2" group-title="地方台",菏泽2 (720P)
+http://live.hznet.tv:1935/live/live2/500K/tzwj_video.m3u8
+#EXTINF:-1 tvg-name="营山" group-title="地方台",营山 (720P)
+https://m3u8channel.ysxtv.cn/nmip-media/channellive/channel101492/playlist.m3u8
+#EXTINF:-1 tvg-name="牟平综合" group-title="地方台",牟平综合 (720P)
+https://alivealone302.litenews.cn/281/e03b233ea16a459cb2c8fc77e522ddb0/playlist.m3u8?k=03220382aee1ff939a6259e8192c272b&t=1797908258
+#EXTINF:-1 tvg-name="红河" group-title="地方台",红河 (720P)
+https://live.hh.cn/hhtv1/index.m3u8
+#EXTINF:-1 tvg-name="巴中综合" group-title="地方台",巴中综合 (720P)
+http://ocj2.kksmg.com/ocj1/ocj1.m3u8
+#EXTINF:-1 tvg-name="广州综合" group-title="地方台",广州综合 (720P)
+https://tencentplaybusiness.gztv.com/live/zonghes.m3u8
 #EXTINF:-1 tvg-name="东莞新闻综合" group-title="地方台",东莞新闻综合 (720P)
 https://stream.sun0769.com/dgrtv1/mp4tv1_800/index.m3u8
 #EXTINF:-1 tvg-name="东阳影视生活" group-title="地方台",东阳影视生活 (720P)
@@ -250,8 +764,6 @@ http://nklive.nbs.cn/hls/d511bc9d-a694-4453-b3a2-4fc842cc97a1/index.m3u8
 http://hls.nntv.cn/nnlive/YSYL_244.m3u8
 #EXTINF:-1 tvg-name="南宁都市生活" group-title="地方台",南宁都市生活 (720P)
 http://615bbf179ba53515dccad7b1da5d1ad9.livehwc3.cn/hls.nntv.cn/nnlive/WLSH_24.m3u8?sub_m3u8=true&edge_slice=true&user_session_id=2598844eaee8a4265e706fc14b3fc11d
-#EXTINF:-1 tvg-name="嵊州新闻综合" group-title="地方台",嵊州新闻综合 (720P)
-http://l.cztvcloud.com/channels/lantian/SXshengzhou1/720p.m3u8?zzhed#http://l.cztvcloud.com/channels/lantian/SXshengzhou1/720p.m3u8
 #EXTINF:-1 tvg-name="嵊泗综合" group-title="地方台",嵊泗综合 (720P)
 http://l.cztvcloud.com/channels/lantian/SXshengzhou1/720p.m3u8?zzhed
 #EXTINF:-1 tvg-name="常熟民生" group-title="地方台",常熟民生 (720P)
@@ -266,10 +778,6 @@ http://l.cztvcloud.com/channels/lantian/SXpinghu2/720p.m3u8
 https://m3u8.channel.dzsm.com/nmip-media/channellive/channel101257/playlist.m3u8
 #EXTINF:-1 tvg-name="广元综合" group-title="地方台",广元综合 (720P)
 https://m3u8.channel.dzsm.com/nmip-media/channellive/channel100999/playlist.m3u8
-#EXTINF:-1 tvg-name="广州新闻" group-title="地方台",广州新闻 (720P)
-http://tencentplay.gztv.com/live/xinwen.m3u8?txSecret=d2c2db0b598c02ec1b5623728434d367&txTime=18d57929bd3
-#EXTINF:-1 tvg-name="广州综合" group-title="地方台",广州综合 (720P)
-https://tencentplaybusiness.gztv.com/live/zonghes.m3u8
 #EXTINF:-1 tvg-name="开化国家公园" group-title="地方台",开化国家公园 (720P)
 http://l.cztvcloud.com/channels/lantian/SXkaihua2/720p.m3u8
 #EXTINF:-1 tvg-name="开化新闻综合" group-title="地方台",开化新闻综合 (720P)
@@ -298,16 +806,8 @@ http://ali-m-l.cztv.com/channels/lantian/channel006/720p.m3u8
 http://ali-m-l.cztv.com/channels/lantian/channel04/720p.m3u8
 #EXTINF:-1 tvg-name="浙江数码时代" group-title="地方台",浙江数码时代 (720P)
 http://ali-m-l.cztv.com/channels/lantian/channel12/720p.m3u8
-#EXTINF:-1 tvg-name="浙江经视" group-title="地方台",浙江经视 (720P)
-http://ali-m-l.cztv.com/channels/lantian/channel003/720p.m3u8
 #EXTINF:-1 tvg-name="海宁新闻综合" group-title="地方台",海宁新闻综合 (720P)
 https://p2hs.vzan.com/slowlive/317913155078575177/live.m3u8
-#EXTINF:-1 tvg-name="湖州公共民生" group-title="地方台",湖州公共民生 (720P)
-http://hzcm-live.media.hugd.com/1e6b554b9ab74513958c0e1ffe664d22/9acaa7634309494cb29a85eb12136607.m3u8?auth_key=2272900830-9a2389b8bf4e49d580d4ad807423d326-0-ea78a5c7a678c436263582d368f5009e
-#EXTINF:-1 tvg-name="湖州文化娱乐" group-title="地方台",湖州文化娱乐 (720P)
-http://hzcm-live.media.hugd.com/613c47f0ab0d4eaa98b21378d0db6ded/0051d31c9dd543a7825eea4e49675b2a.m3u8?auth_key=2277598059-0a5ebfa1c0dc4671b42a60810fc37039-0-fa625b7d1feab612062453c12e3c8887
-#EXTINF:-1 tvg-name="湖州新闻综合" group-title="地方台",湖州新闻综合 (720P)
-http://hzcm-live.media.hugd.com/3f5fa7d64c7c46a38c6bd8ad35e836cc/65128273761b4731ae53729ea6dcf932.m3u8?auth_key=2277598215-9d21c15111244bea8d298c361d31a72e-0-d031198f58d44b0e91ba2e3f3b188865
 #EXTINF:-1 tvg-name="甘孜综合" group-title="地方台",甘孜综合 (720P)
 http://tv.drs.ganzitv.com:8100/channellive/gztv.flv
 #EXTINF:-1 tvg-name="绍兴公共" group-title="地方台",绍兴公共 (720P)
@@ -322,8 +822,6 @@ http://l.cztvcloud.com/channels/lantian/SXjinyun1/720p.m3u8?zzhed?
 https://live-auth.51kandianshi.com/szgd/csztv3.m3u8
 #EXTINF:-1 tvg-name="苏州生活资讯" group-title="地方台",苏州生活资讯 (720P)
 https://live-auth.51kandianshi.com/szgd/csztv5.m3u8
-#EXTINF:-1 tvg-name="营山电视台" group-title="地方台",营山电视台 (720P)
-http://file.ysxtv.cn/cms/videos/nmip-media/channellive/channel4/playlist.m3u8?zsicd#http://file.ysxtv.cn/cms/videos/nmip-media/channellive/channel4/playlist.m3u8
 #EXTINF:-1 tvg-name="萧山新闻综合" group-title="地方台",萧山新闻综合 (720P)
 https://l.cztvcloud.com/channels/lantian/SXxiaoshan1/720p.m3u8
 #EXTINF:-1 tvg-name="萧山生活" group-title="地方台",萧山生活 (720P)
@@ -332,14 +830,90 @@ http://l.cztvcloud.com/channels/lantian/SXxiaoshan2/720p.m3u8?zzhed?
 http://l.cztvcloud.com/channels/lantian/SXxiaoshan1/720p.m3u8
 #EXTINF:-1 tvg-name="象山新闻综合" group-title="地方台",象山新闻综合 (720P)
 http://l.cztvcloud.com/channels/lantian/SXxiangshan1/720p.m3u8
-#EXTINF:-1 tvg-name="邢台生活" group-title="地方台",邢台生活 (720P)
-https://jwcdnqx.hebyun.com.cn/live/xtcsshpd/1500k/tzwj_video.m3u8
-#EXTINF:-1 tvg-name="邢台综合" group-title="地方台",邢台综合 (720P)
-https://jwplay.hebyun.com.cn:443/live/xtsrmtzs/1500k/tzwj_video.m3u8
 #EXTINF:-1 tvg-name="龙游新闻综合" group-title="地方台",龙游新闻综合 (720P)
 http://l.cztvcloud.com/channels/lantian/SXlongyou1/720p.m3u8?zzhed
 #EXTINF:-1 tvg-name="龙游生活娱乐" group-title="地方台",龙游生活娱乐 (720P)
 https://l.cztvcloud.com/channels/lantian/SXlongyou2/720p.m3u8
+#EXTINF:-1 tvg-name="湖州文化娱乐" group-title="地方台",湖州文化娱乐 (720P)
+http://hzcm-live.media.hugd.com/613c47f0ab0d4eaa98b21378d0db6ded/0051d31c9dd543a7825eea4e49675b2a.m3u8?auth_key=2277598059-0a5ebfa1c0dc4671b42a60810fc37039-0-fa625b7d1feab612062453c12e3c8887&fbl=
+#EXTINF:-1 tvg-name="荣县" group-title="地方台",荣县 (720P)
+https://play.rongxianwang.net/ydrx/rongxianlive.m3u8?auth_key=1715846517-0-0-69728c58ca3d40f9331a8cf77d985e93
+#EXTINF:-1 tvg-name="安庆经济生活" group-title="地方台",安庆经济生活 (720P)
+https://aq-live.media.xinhuamm.net/r/ed093a3514bd4174b1dbd5af8a8e0a9c.m3u8?auth_key=2341308528-0-0-1d8df1d541b495f33875e247c9300fc1
+#EXTINF:-1 tvg-name="安庆新闻" group-title="地方台",安庆新闻 (720P)
+https://aq-live.media.xinhuamm.net/r/252b77197b104e1aa2456481204fb656.m3u8?auth_key=2341308330-0-0-4e8ffbdb0c0dcfab23e1b8962730f59d
+#EXTINF:-1 tvg-name="广州综合频道" group-title="地方台",广州综合频道 (720P)
+https://tencentplay.gztv.com/live/zonghes.m3u8?txSecret=9dd8bdb55106c41c87ad50d630b092dd&txTime=18d151ac310
+#EXTINF:-1 tvg-name="湖州新闻综合" group-title="地方台",湖州新闻综合 (720P)
+http://hzcm-live.media.hugd.com/3f5fa7d64c7c46a38c6bd8ad35e836cc/65128273761b4731ae53729ea6dcf932.m3u8?auth_key=2277598215-9d21c15111244bea8d298c361d31a72e-0-d031198f58d44b0e91ba2e3f3b188865&amp;fbl=
+#EXTINF:-1 tvg-name="仪陇" group-title="地方台",仪陇 (720P)
+https://live.yilongnews.com/live/ylzhpd.m3u8?auth_key=1741134122-0-0-fbf8d764c05b0a2547234f0f9f64e4b6
+#EXTINF:-1 tvg-name="湖州公共频道" group-title="地方台",湖州公共频道 (720P)
+http://hzcm-live.media.hugd.com/1e6b554b9ab74513958c0e1ffe664d22/9acaa7634309494cb29a85eb12136607.m3u8?auth_key=2272900830-9a2389b8bf4e49d580d4ad807423d326-0-ea78a5c7a678c436263582d368f5009e
+#EXTINF:-1 tvg-name="恩施文旅" group-title="地方台",恩施文旅 (720P)
+https://46240.hlsplay.aodianyun.com/tv_radio_46240/tv_channel_1811.m3u8?auth_key=4857760464-0-0-ecabcbf26d39dc20cde584db2fa2a053&extra_key=D1dJezG95YTkYytoe8tr2Qhf-jhFFJmJpij9JNzLnfjYgxE5Q69rjZT1b2VrOxeb2zvhRo107e0Ze_h5agVjcLhNxl4RzjBShtdz-pQKUqaNbHnJMUJaS637QCoHNkKlJAb5i0lkR8MlxmIB6LIGojFm8kqvpZp_pI7SG10olDg
+#EXTINF:-1 tvg-name="广州新闻" group-title="地方台",广州新闻 (720P)
+https://tencentplay.gztv.com/live/xinwen.m3u8?txSecret=6f73647cae387d01a3c2132074132a83&txTime=18d00acf487
+#EXTINF:-1 tvg-name="成都高新" group-title="地方台",成都高新 (720P)
+https://livepgc.chinamcache.com/pgc/d849e3b837e34409b46124c267a8a1cf.m3u8?auth_key=1719565624-0-0-c80453df5f2edc88776ce766e497b52b
+#EXTINF:-1 tvg-name="湖州公共民生" group-title="地方台",湖州公共民生 (720P)
+http://hzcm-live.media.hugd.com/1e6b554b9ab74513958c0e1ffe664d22/9acaa7634309494cb29a85eb12136607.m3u8?auth_key=2272900830-9a2389b8bf4e49d580d4ad807423d326-0-ea78a5c7a678c436263582d368f5009e
+#EXTINF:-1 tvg-name="桓台综合" group-title="地方台",桓台综合 (600P)
+https://alivealone302.litenews.cn/23/59ef9e96100c4bdaac6421fe00b7d1c9/playlist.m3u8?k=c8e4301b653f051689760d291225bef8&t=1797908260
+#EXTINF:-1 tvg-name="桓台影视" group-title="地方台",桓台影视 (600P)
+https://alivealone302.litenews.cn/23/696df531d303409f9df43709e521bc5f/playlist.m3u8?k=8d342d539003bcbb346cc9b6d26fb1b7&t=1797908260
+#EXTINF:-1 tvg-name="夏津公共" group-title="地方台",夏津公共 (600P)
+https://alivealone302.litenews.cn/223/25245a8cce65456d8a6f7cc888a71a0f/playlist.m3u8?k=0ac8b8f46cc5837002bc40b79c7db7f6&t=1797908259
+#EXTINF:-1 tvg-name="夏津综合" group-title="地方台",夏津综合 (600P)
+https://alivealone302.litenews.cn/223/3063a8992d0845ffa3f793d334a388a5/playlist.m3u8?k=7a2d9a01b2880a554d3ce913ad8d5445&t=1797908259
+#EXTINF:-1 tvg-name="禹城综合" group-title="地方台",禹城综合 (600P)
+https://alivealone302.litenews.cn/235/80e197e53ad04d7cb3dea327d78a5487/playlist.m3u8?k=af0afc84e801b7810d27f3e98e9880b8&t=1797908259
+#EXTINF:-1 tvg-name="柳河综合" group-title="地方台",柳河综合 (576P)
+http://stream5.jlntv.cn/lh/sd/live.m3u8
+#EXTINF:-1 tvg-name="吉林东丰综合" group-title="地方台",吉林东丰综合 (576P)
+http://stream5.jlntv.cn/df/playlist.m3u8
+#EXTINF:-1 tvg-name="泗水新闻" group-title="地方台",泗水新闻 (576P)
+https://alivealone302.litenews.cn/117/957af2470f0846f99a0f446f74532ea9/playlist.m3u8?k=509db97b67cf15fa2f49fd797279ce51&t=1797908258
+#EXTINF:-1 tvg-name="铜梁综合" group-title="地方台",铜梁综合 (576P)
+http://183.64.174.171:40123/ch1.m3u8
+#EXTINF:-1 tvg-name="东平民生" group-title="地方台",东平民生 (576P)
+https://alivealone302.litenews.cn/187/79c9250a48db4b77bf0e58cf9a06c06c/playlist.m3u8?k=cdfd8931bd00bcde0eec487139f2e5e3&t=1797908260
+#EXTINF:-1 tvg-name="阳谷影视" group-title="地方台",阳谷影视 (576P)
+https://alivealone302.litenews.cn/81/21c012eeb5d24414ac302b958ff74799/playlist.m3u8?k=acd77fdfbde0b2ce63143cb8117138e1&t=1797908260
+#EXTINF:-1 tvg-name="阳谷综合" group-title="地方台",阳谷综合 (576P)
+https://alivealone302.litenews.cn/81/778c07804b9d447b8a960ac996af0855/playlist.m3u8?k=66a9c0f14397347aa5fa57c23bcbce00&t=1797908260
+#EXTINF:-1 tvg-name="白城洮南综合" group-title="地方台",白城洮南综合 (576P)
+http://stream5.jlntv.cn/tn/playlist.m3u8
+#EXTINF:-1 tvg-name="罗庄影视" group-title="地方台",罗庄影视 (576P)
+https://alivealone302.litenews.cn/147/0dcdf6e4e72440e5b51bc15eaa887870/playlist.m3u8?k=62f296305bdcbbe39ce2b538260832e4&t=1797908258
+#EXTINF:-1 tvg-name="广安公共频道" group-title="地方台",广安公共频道 (576P)
+http://live1.gatv.com.cn:85/live/GGPD_ggpdzm.m3u8
+#EXTINF:-1 tvg-name="吉林东辽综合" group-title="地方台",吉林东辽综合 (576P)
+http://stream5.jlntv.cn/dl/playlist.m3u8
+#EXTINF:-1 tvg-name="吉林公主岭综合" group-title="地方台",吉林公主岭综合 (576P)
+http://stream5.jlntv.cn/gzl/playlist.m3u8
+#EXTINF:-1 tvg-name="广西综艺" group-title="地方台",广西综艺 (576P)
+http://36.136.38.87:85/tsfile/live/1006_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="禹城综艺" group-title="地方台",禹城综艺 (576P)
+https://alivealone302.litenews.cn/235/4ca013b7e46849dc95b2dbdf5a9379c5/playlist.m3u8?k=22a0d923e290c48ed03abb4da966e731&t=1797908259
+#EXTINF:-1 tvg-name="泗水文化" group-title="地方台",泗水文化 (576P)
+https://alivealone302.litenews.cn/117/06862dc2472f4acebc7544620879f558/playlist.m3u8?k=209539448aa8f2063782d9b4da0b7710&t=1797908259
+#EXTINF:-1 tvg-name="广西影视" group-title="地方台",广西影视 (576P)
+http://36.136.38.87:85/tsfile/live/1007_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="吉林磐石综合" group-title="地方台",吉林磐石综合 (576P)
+http://stream5.jlntv.cn/ps/playlist.m3u8
+#EXTINF:-1 tvg-name="吉林辉南综合" group-title="地方台",吉林辉南综合 (576P)
+http://stream5.jlntv.cn/hn/playlist.m3u8
+#EXTINF:-1 tvg-name="青冈综合" group-title="地方台",青冈综合 (576P)
+https://rmplive.hljtv.com/live/qinggang.m3u8
+#EXTINF:-1 tvg-name="广西都市" group-title="地方台",广西都市 (576P)
+http://36.136.38.87:85/tsfile/live/1001_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="广西新闻" group-title="地方台",广西新闻 (576P)
+http://36.136.38.87:85/tsfile/live/0006_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="临淄生活" group-title="地方台",临淄生活 (576P)
+https://alivealone302.litenews.cn/151/3c0c03d3473345ff8d15098bc2b679ea/playlist.m3u8?k=91eae348b9cd94fe3ac13a5adfd431d0&t=1797908260
+#EXTINF:-1 tvg-name="罗庄综合" group-title="地方台",罗庄综合 (576P)
+https://alivealone302.litenews.cn/147/1373a84fafee4225baf791cdb573d4f7/playlist.m3u8?k=49e66bbdd70bb2d55002dccf48376a37&t=1797908258
 #EXTINF:-1 tvg-name="余姚姚江文化" group-title="地方台",余姚姚江文化 (576P)
 https://l.cztvcloud.com/channels/lantian/SXyuyao3/720p.m3u8
 #EXTINF:-1 tvg-name="句容党建" group-title="地方台",句容党建 (576P)
@@ -362,16 +936,62 @@ http://stream8.jlntv.cn/shulan/sd/live.m3u8?_upt=332db6421699196585
 http://stream5.jlntv.cn/hn/sd/live.m3u8
 #EXTINF:-1 tvg-name="金川乡村" group-title="地方台",金川乡村 (576P)
 http://live.jinchuanrmt.com:90/live/jcxc.m3u8?zsicd
-#EXTINF:-1 tvg-name="铜梁综合" group-title="地方台",铜梁综合 (576P)
-http://183.64.174.171:40123/ch1.m3u8?zzhongqd
 #EXTINF:-1 tvg-name="长白朝语" group-title="地方台",长白朝语 (576P)
 http://hplayer1.juyun.tv:80/camera/11344136.m3u8
+#EXTINF:-1 tvg-name="河北影视" group-title="地方台",河北影视 (540P)
+http://tv.pull.hebtv.com/jishi/yingshijupindao.m3u8?t=1893427200&k=2bbbb53c494c02c044ed8805c541df4e
+#EXTINF:-1 tvg-name="河北经济" group-title="地方台",河北经济 (540P)
+https://tv.pull.hebtv.com/jishi/jingjishenghuo.m3u8?t=1797915470&k=0a5bdcb43cc853a2f86f22a889d2398a
+#EXTINF:-1 tvg-name="河北少儿" group-title="地方台",河北少儿 (540P)
+https://tv.pull.hebtv.com/jishi/nongminpindao.m3u8?t=1797915470&k=0b7bd5df25a58fbc83d4291b1e5e06f6
+#EXTINF:-1 tvg-name="河北都市" group-title="地方台",河北都市 (540P)
+https://tv.pull.hebtv.com/zhibo/yingshijupindao.m3u8?t=1797915470&k=942205d1af3e4be33440f2128bee5b9a
+#EXTINF:-1 tvg-name="河北三农" group-title="地方台",河北三农 (540P)
+https://tv.pull.hebtv.com/jishi/dushipindao.m3u8?t=1797915470&k=44f93f17d1a313fae918500bfff2bfc8
 #EXTINF:-1 tvg-name="洞头综合" group-title="地方台",洞头综合 (540P)
 http://l.cztvcloud.com/channels/lantian/SXdongtou1/720p.m3u8
 #EXTINF:-1 tvg-name="剑阁综合" group-title="地方台",剑阁综合 (528P)
 https://m3u8.channel.dzsm.com/nmip-media/channellive/channel105549/playlist.m3u8
 #EXTINF:-1 tvg-name="朝天综合" group-title="地方台",朝天综合 (528P)
 https://m3u8.channel.dzsm.com/nmip-media/channellive/channel104601/playlist.m3u8
+#EXTINF:-1 tvg-name="乐安" group-title="地方台",乐安 (480P)
+http://play-a2.quklive.com/live/1752744744088073.m3u8
+#EXTINF:-1 tvg-name="莒南综合" group-title="地方台",莒南综合 (480P)
+https://alivealone302.litenews.cn/105/be75f7ba3c9a4aafbf52431c47f34d96/playlist.m3u8?k=c60d6135ce26884efbe5b89a0cee9163&t=1797908258
+#EXTINF:-1 tvg-name="荣成综合" group-title="地方台",荣成综合 (480P)
+https://alivealone302.litenews.cn/77/8fee08439d704c96a065c38f42d2bac8/playlist.m3u8?k=9e9e8b352ace647de8ef1f6f8293f131&t=1797908259
+#EXTINF:-1 tvg-name="东营区科教" group-title="地方台",东营区科教 (480P)
+https://alivealone302.litenews.cn/163/cc1c7080f1be4e20aec6a437913f365b/playlist.m3u8?k=a77906f48b0b3d847f8fbea0e5122a6c&t=1797908259
+#EXTINF:-1 tvg-name="东营区新闻" group-title="地方台",东营区新闻 (480P)
+https://alivealone302.litenews.cn/163/5a9c961850234e4c9331aa447e03471c/playlist.m3u8?k=9c27bc9099d20f196c91c2bba0456439&t=1797908259
+#EXTINF:-1 tvg-name="信阳文旅" group-title="地方台",信阳文旅 (480P)
+https://rtmp.xytv.cn/live/118cfcf8c6df.m3u8
+#EXTINF:-1 tvg-name="荣成生活" group-title="地方台",荣成生活 (480P)
+https://alivealone302.litenews.cn/77/4efab9419e7c4d9398a9ac543bba7565/playlist.m3u8?k=ecf46ed8716a1b7c3cc44d96691c4f59&t=1797908259
+#EXTINF:-1 tvg-name="庆安综合" group-title="地方台",庆安综合 (480P)
+https://masterpull.hljtv.com/live/ayksl1Ur.m3u8
+#EXTINF:-1 tvg-name="莒南影视" group-title="地方台",莒南影视 (480P)
+https://alivealone302.litenews.cn/105/de9cc9c2de4e457ea68be0ca7c567531/playlist.m3u8?k=883e22ba2637533335cffe9aca46f317&t=1797908258
+#EXTINF:-1 tvg-name="张店综合" group-title="地方台",张店综合 (404P)
+https://alivealone302.litenews.cn/101/26255fe556d14adbbe0aa5b138974e22/playlist.m3u8?k=a5b699fe80452ec5edde6a839d3fa361&t=1797908260
+#EXTINF:-1 tvg-name="荣昌综合" group-title="地方台",荣昌综合 (404P)
+http://183.64.181.25:40023/rongchang01.m3u8
+#EXTINF:-1 tvg-name="茌平综合" group-title="地方台",茌平综合 (404P)
+https://alivealone302.litenews.cn/31/112df63fd99c4645a442ecb065948bc9/playlist.m3u8?k=b3f89d356d754d2b394f97405d7cf8fc&t=1797908260
+#EXTINF:-1 tvg-name="五家渠综合频道" group-title="地方台",五家渠综合频道 (404P)
+https://liveout.btzx.com.cn/62ds9e/d9vi5g.m3u8
+#EXTINF:-1 tvg-name="陕西8" group-title="地方台",陕西8 (404P)
+http://gxlive.snrtv.com/sx8-SD.m3u8
+#EXTINF:-1 tvg-name="张店图文" group-title="地方台",张店图文 (404P)
+https://alivealone302.litenews.cn/101/2e49c32b085149f08128b1fdff33af04/playlist.m3u8?k=01a934b4dbbdf54882b63dab19377981&t=1797908260
+#EXTINF:-1 tvg-name="陕西1" group-title="地方台",陕西1 (404P)
+http://gxlive.snrtv.com/sx1-SD.m3u8
+#EXTINF:-1 tvg-name="陕西7" group-title="地方台",陕西7 (404P)
+http://gxlive.snrtv.com/sx7-SD.m3u8
+#EXTINF:-1 tvg-name="陕西5" group-title="地方台",陕西5 (404P)
+http://gxlive.snrtv.com/sx5-SD.m3u8
+#EXTINF:-1 tvg-name="陕西3" group-title="地方台",陕西3 (404P)
+http://gxlive.snrtv.com/sx3-SD.m3u8
 #EXTINF:-1 tvg-name="陕西体育休闲" group-title="地方台",陕西体育休闲 (404P)
 http://gxlive.snrtv.com/sx7-SD.m3u8
 #EXTINF:-1 tvg-name="陕西新闻资讯" group-title="地方台",陕西新闻资讯 (404P)
@@ -386,17 +1006,45 @@ http://gxlive.snrtv.com/sx2-SD.m3u8
 http://gxlive.snrtv.com/sx3-SD.m3u8
 #EXTINF:-1 tvg-name="野行者「其他」" group-title="地方台",野行者「其他」 (384P)
 http://tv.zimtv.cn/tv/player/api/huya.php?id=20072663
+#EXTINF:-1 tvg-name="兖州生活" group-title="地方台",兖州生活 (360P)
+https://alivealone302.litenews.cn/231/be2ffd456c144128b5981d210641438c/playlist.m3u8?k=800a8f5b8a8b6f6e25989a318bfb5686&t=1797908259
+#EXTINF:-1 tvg-name="兖州新闻" group-title="地方台",兖州新闻 (360P)
+https://alivealone302.litenews.cn/231/daf70581bbf64c25905608d722adfa05/playlist.m3u8?k=ffaad9b427872dbffcecee05769d4814&t=1797908259
 #EXTINF:-1 tvg-name="浙江留学" group-title="地方台",浙江留学 (360P)
 http://ali-vl.cztv.com/channels/lantian/channel009/360p.m3u8
 #EXTINF:-1 tvg-name="韩国EBS少儿" group-title="地方台",韩国EBS少儿 (360P)
 http://ebsonairios.ebs.co.kr/ebsutablet500k/tablet500k/playlist.m3u8
+#EXTINF:-1 tvg-name="惠民综合" group-title="地方台",惠民综合 (270P)
+https://alivealone302.litenews.cn/211/22b6a70cae46443b857d5ff1a12f9dce/playlist.m3u8?k=bd70b60da5c4aeec0f0981f597b66f23&t=1797908259
+#EXTINF:-1 tvg-name="庆云生活" group-title="地方台",庆云生活 (270P)
+https://alivealone302.litenews.cn/5/d50cf46c986949a58dafa52d15ddd171/playlist.m3u8?k=c57116a72dfaff7c3ce3e27c077a67e8&t=1797908259
+#EXTINF:-1 tvg-name="惠民影视" group-title="地方台",惠民影视 (270P)
+https://alivealone302.litenews.cn/211/8f6e0b8b2ec74a1796a7d28770a3c944/playlist.m3u8?k=635d157919ed80ccf44761981bdd8341&t=1797908259
+#EXTINF:-1 tvg-name="陵城综合" group-title="地方台",陵城综合 (270P)
+https://alivealone302.litenews.cn/215/88777643f93a427aaf6521d27de78123/playlist.m3u8?k=cfd17324914bfbb653636566213b34c7&t=1797908259
+#EXTINF:-1 tvg-name="长岛" group-title="地方台",长岛 (268P)
+https://alivealone302.litenews.cn/175/4b31e523957c4edeaca32b7dc5693b01/playlist.m3u8?k=f0556567c4fdda081e5252d04635aedd&t=1797908258
+#EXTINF:-1 tvg-name="通化县综合" group-title="地方台",通化县综合 (240P)
+http://stream5.jlntv.cn/thx/playlist.m3u8
+#EXTINF:-1 tvg-name="汪清综合" group-title="地方台",汪清综合 (240P)
+http://stream5.jlntv.cn/wq/sd/live.m3u8
+#EXTINF:-1 tvg-name="延边-2" group-title="地方台",延边-2 (240P)
+http://stream5.jlntv.cn/wq/playlist.m3u8
 #EXTINF:-1 tvg-name="九台综合" group-title="地方台",九台综合 (240P)
 http://stream10.jlntv.cn/jiutaitv/sd/live.m3u8
 #EXTINF:-1 tvg-name="延边2" group-title="地方台",延边2 (240P)
 http://stream5.jlntv.cn/wq/playlist.m3u8
 #EXTINF:-1 tvg-name="敦化一套" group-title="地方台",敦化一套 (240P)
 http://stream8.jlntv.cn/dhtv/playlist.m3u8
-#EXTINF:-1 tvg-name="汪清综合" group-title="地方台",汪清综合 (240P)
-http://stream5.jlntv.cn/wq/sd/live.m3u8
 #EXTINF:-1 tvg-name="长白山电视台" group-title="地方台",长白山电视台 (240P)
 http://stream8.jlntv.cn/cbstv/sd/live.m3u8?zjild
+#EXTINF:-1 tvg-name="奎屯汉语综合" group-title="地方台",奎屯汉语综合 (0P)
+http://218.84.12.186:8001/hls/main/playlist.m3u8
+#EXTINF:-1 tvg-name="绥棱综合" group-title="地方台",绥棱综合 (0P)
+https://masterpull.hljtv.com/live/p7WSvrJJ.m3u8
+#EXTINF:-1 tvg-name="海伦综合" group-title="地方台",海伦综合 (0P)
+https://rmplive.hljtv.com/live/hailun.m3u8
+#EXTINF:-1 tvg-name="同江电视台" group-title="地方台",同江电视台 (0P)
+https://rmplive.hljtv.com/live/tongjiang.m3u8
+#EXTINF:-1 tvg-name="同江综合" group-title="地方台",同江综合 (0P)
+https://masterpull.hljtv.com/live/oFc7fCUf.m3u8

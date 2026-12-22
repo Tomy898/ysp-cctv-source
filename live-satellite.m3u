@@ -1,36 +1,86 @@
 #EXTM3U x-tvg-url="https://live.fanmingming.cn/e.xml"
-# 卫视 — 2026-12-22 实测直连；组内按分辨率降序、同档按起播升序
-#EXTINF:-1 tvg-name="东南卫视" group-title="卫视",东南卫视 (1080P)
-http://live.zohi.tv/video/s10001-fztv-3/index.m3u8
-#EXTINF:-1 tvg-name="东方卫视" group-title="卫视",东方卫视 (1080P)
-http://bp-resource-dfl.bestv.cn/155/3/video.m3u8
-#EXTINF:-1 tvg-name="东方卫视4K" group-title="卫视",东方卫视4K (1080P)
-https://bp-resource-dfl.bestv.cn/148/3/video.m3u8
-#EXTINF:-1 tvg-name="内蒙古卫视" group-title="卫视",内蒙古卫视 (1080P)
-https://live.264788.xyz/channel/neimengguweishi?streamid=81a015dbecf3031d7d847b7a9b059f67&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
-#EXTINF:-1 tvg-name="吉林卫视" group-title="卫视",吉林卫视 (1080P)
-http://221.7.175.154:8445/tsfile/live/1014_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="四川卫视" group-title="卫视",四川卫视 (1080P)
-https://live.264788.xyz/channel/sichuanweishi4k?streamid=401bf692a1a8b91298f26077d53316d6&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
-#EXTINF:-1 tvg-name="宁夏卫视" group-title="卫视",宁夏卫视 (1080P)
-https://live.264788.xyz/channel/ningxiaweishi?streamid=551474d02bee1c160e1692e22c45ddba&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
-#EXTINF:-1 tvg-name="山西卫视" group-title="卫视",山西卫视 (1080P)
-https://live.264788.xyz/channel/shanxiweishi?streamid=eeb7d60ca6e0db131ea7a092a3cd28d2&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
-#EXTINF:-1 tvg-name="新疆卫视" group-title="卫视",新疆卫视 (1080P)
-https://live.264788.xyz/channel/xinjiangweishi?streamid=4f481f56ae39ce5d24203471de9df635&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
-#EXTINF:-1 tvg-name="江西卫视" group-title="卫视",江西卫视 (1080P)
-https://live.264788.xyz/channel/jiangxiweishi?streamid=555198f31caa33506ac6abb70d788959&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
-#EXTINF:-1 tvg-name="河南卫视" group-title="卫视",河南卫视 (1080P)
-https://tv1288.xyz/hntv.php?id=hnws
+# 卫视 — 2026-12-22 实测；排序：分辨率降序 → 无鉴权优先 → 起播升序
 #EXTINF:-1 tvg-name="湖南卫视" group-title="卫视",湖南卫视 (1080P)
 http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/Y2RuZXhfaWQ9YWxfaGxzX2xkdnQmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8
+#EXTINF:-1 tvg-name="延边卫视" group-title="卫视",延边卫视 (1080P)
+https://srs.iyb983.cn/video/CYS/index.m3u8
+#EXTINF:-1 tvg-name="西藏卫视" group-title="卫视",西藏卫视 (1080P)
+https://tv.vtibet.cn/live/h701F9MpxzPDyE.m3u8?secret=7413053f2bc6d45d68485d66fd72de78&time=6b29e6ff
+#EXTINF:-1 tvg-name="西藏藏语卫视" group-title="卫视",西藏藏语卫视 (1080P)
+https://tv.vtibet.cn/live/r31M7Qa5hm7wrP.m3u8?secret=f7aeb914c151c2d3d9b441b9609c5dfa&time=6b29e6ff
+#EXTINF:-1 tvg-name="兵团卫视" group-title="卫视",兵团卫视 (1080P)
+https://liveout.btzx.com.cn/62ds9e/yil08g.m3u8?timestamp=20261221140000&encrypt=e2bea4d05590bc81149cf61959acc6de
+#EXTINF:-1 tvg-name="厦门卫视" group-title="卫视",厦门卫视 (1080P)
+https://live4-fuyun.fjtv.net/hb_xmtv/sd/live.m3u8?_upt=0c5af72d1797913212
+#EXTINF:-1 tvg-name="青海卫视" group-title="卫视",青海卫视 (1080P)
+https://live.qhbtv.com.cn/qhws/sd/live.m3u8?timestamp=1797914397&encrypt=ed6eff928e3b3b37d5f5eb734675711e
 #EXTINF:-1 tvg-name="贵州卫视" group-title="卫视",贵州卫视 (1080P)
-https://live.264788.xyz/channel/guizhouweishi?streamid=091bd59ea031989839c23459bb8cc9d4&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
+http://live-dtocnc-cdn.ysp.cctv.cn/228D819D23DECDD47E9A71B289BD5DE55CEC289F9AF9EA9AECA665122200461548BCD014BCBC04440AE77C71D68767A8D280FD808991244A947722D77E7E0EDA1A5C4F83984805EEFD87925E49CB1F9866478AC1307D84F6BF73CA140D211FE8650DE043ECABC3269614DF3CEC3408B5BE5A8917313CEF72DA7D6E7FF1C3803E40BF63D859E3E18225423540372C8901B37C413C2A1F9FC0A1717323DA0EC6142BAF4463560051E6C4CB3491AB0474A1/2024061603.m3u8?from=player&svrtime=1797908214&pid=600002490&cdn=5505
+#EXTINF:-1 tvg-name="东方卫视" group-title="卫视",东方卫视 (1080P)
+http://bp-resource-dfl.bestv.cn/155/3/video.m3u8
+#EXTINF:-1 tvg-name="东南卫视" group-title="卫视",东南卫视 (1080P)
+http://live.zohi.tv/video/s10001-fztv-3/index.m3u8
+#EXTINF:-1 tvg-name="河南卫视" group-title="卫视",河南卫视 (1080P)
+https://tv1288.xyz/hntv.php?id=hnws
+#EXTINF:-1 tvg-name="吉林卫视" group-title="卫视",吉林卫视 (1080P)
+http://221.7.175.154:8445/tsfile/live/1014_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="东方卫视4K" group-title="卫视",东方卫视4K (1080P)
+https://bp-resource-dfl.bestv.cn/148/3/video.m3u8
+#EXTINF:-1 tvg-name="浙江卫视" group-title="卫视",浙江卫视 (1080P)
+http://zappl02.cztv.com/live/channel011080Pnew.m3u8?auth_key=1797908224-0-0-42ef9d5e3172fa3cf9e047ccb50f7d10
+#EXTINF:-1 tvg-name="江苏卫视" group-title="卫视",江苏卫视 (1080P)
+https://litchi-play-encrypted.jstv.com/applive/jswspro.m3u8?txSecret=4a2afc1987e7ee4c9152961639a18594&txTime=1797994221
+#EXTINF:-1 tvg-name="优漫卡通" group-title="卫视",优漫卡通 (1080P)
+https://litchi-play-encrypted.jstv.com/applive/ymktpro.m3u8?txSecret=d82c5e3d7adb559f3d5cf6aacf73ea6d&txTime=1797994419
+#EXTINF:-1 tvg-name="深圳卫视" group-title="卫视",深圳卫视 (1080P)
+https://alicdn-gehua-live.5gtv.com.cn/live/CBN_XP_szwsHD.m3u8?sourcenet=GEHUA&nonstr=1022b926-5c86-467d-ac4b-565de3dac9e3&term=1797911650667&timestamp=1797908050667&sign=088becd248f88e848d3b34f9f2739a63&t=1&v=126&auth_key=1797908050-0-0-43b58f61b0e6e3985e63a7e86e83e1b3
+#EXTINF:-1 tvg-name="江苏教育" group-title="卫视",江苏教育 (1080P)
+https://litchi-play-encrypted.jstv.com/applive/jsjypro.m3u8?txSecret=25adabbbebb37ece272598e96b642149&txTime=1797994295
+#EXTINF:-1 tvg-name="广东卫视" group-title="卫视",广东卫视 (1080P)
+https://live1.nty.tv189.com/tm-ysgdws-4000k.m3u8?sign=6fcd2905db92e659f6d2e0ec65fe3b29&qualityCode=&qualityid=8192&version=1&guid=d415a883-0024-c5a5-9fb9-423a82d2f3fa&app=115010310149&cookie=0767525e-fd5a-4692-992b-8fd83b955f5f&session=0c48c2beb024954472c7511e7aa7de86&uid=104300489305348260101&uname=MTg5MDY4OTA2MTQ%3D&time=20261222100240&videotype=1&cid=C8000000000000000001754382496477&cname=&cateid=&dev=000001&ep=1&os=30&ps=0099&clienttype=undefined%2FChrome%2FWindows&appver=1.0.16.1&res=&channelid=01833310&pid=1000000432&orderid=&nid=&cp=&sp=&ip=MTEwLjQyLjUyLjE4MA%3D%3D&ipSign=e00a6c672d7ccb5a4832806db4234177&cdntoken=api_6b29da400f606&a=kHvM9A%2BYUMaNbHz7cotTl%2BL4fsanGyCh0JEixbsWN%2FnhzeSDCih8KDUkQl8%2FdCzT&pvv=&playseek=1&t=6b2a1280&playSign=8620f00cf4b9993b86b7583b936abc71
+#EXTINF:-1 tvg-name="四川卫视" group-title="卫视",四川卫视 (1080P)
+https://live.264788.xyz/channel/sichuanweishi4k?streamid=401bf692a1a8b91298f26077d53316d6&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
 #EXTINF:-1 tvg-name="陕西卫视" group-title="卫视",陕西卫视 (1080P)
 https://live.264788.xyz/channel/shaanxiweishi?streamid=9dc887dba8ecb4e4143baf4f2373800c&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
+#EXTINF:-1 tvg-name="宁夏卫视" group-title="卫视",宁夏卫视 (1080P)
+https://live.264788.xyz/channel/ningxiaweishi?streamid=551474d02bee1c160e1692e22c45ddba&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
+#EXTINF:-1 tvg-name="新疆卫视" group-title="卫视",新疆卫视 (1080P)
+https://live.264788.xyz/channel/xinjiangweishi?streamid=4f481f56ae39ce5d24203471de9df635&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
+#EXTINF:-1 tvg-name="山西卫视" group-title="卫视",山西卫视 (1080P)
+https://live.264788.xyz/channel/shanxiweishi?streamid=eeb7d60ca6e0db131ea7a092a3cd28d2&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
+#EXTINF:-1 tvg-name="江西卫视" group-title="卫视",江西卫视 (1080P)
+https://live.264788.xyz/channel/jiangxiweishi?streamid=555198f31caa33506ac6abb70d788959&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
+#EXTINF:-1 tvg-name="内蒙古卫视" group-title="卫视",内蒙古卫视 (1080P)
+https://live.264788.xyz/channel/neimengguweishi?streamid=81a015dbecf3031d7d847b7a9b059f67&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
+#EXTINF:-1 tvg-name="甘肃卫视" group-title="卫视",甘肃卫视 (720P)
+https://live.gstv.com.cn/live/oxfhvoy.m3u8
 #EXTINF:-1 tvg-name="人间卫视" group-title="卫视",人间卫视 (720P)
 https://5ddce30eb4b55.streamlock.net/bltvhd/bltv1/chunklist_w511254805.m3u8
-#EXTINF:-1 tvg-name="广东卫视" group-title="卫视",广东卫视 (720P)
-https://txmov2.a.kwimgs.com/upic/2023/01/26/09/BMjAyMzAxMjYwOTE3NDVfNzM5MzQzNzIyXzk0NjI1OTUwNTA3XzBfMw==_b_B81ddda927d33445d544befd008e60109.mp4
+#EXTINF:-1 tvg-name="北京卫视" group-title="卫视",北京卫视 (720P)
+https://alicdn-hunan-live.5gtv.com.cn/live/CBN_XP_bjwsHD.m3u8?sourcenet=HUNAN&nonstr=27c4559f-1efe-407c-bb9a-be56ef2804f6&term=1797910769785&timestamp=1797907169785&sign=75ab85c063f7826d507a6eb996d2d307&t=1&v=126&auth_key=1797907169-0-0-3e3f65be18ba5f54362cbe74b7e18ac8
+#EXTINF:-1 tvg-name="安徽卫视" group-title="卫视",安徽卫视 (720P)
+https://alicdn-hunan-live.5gtv.com.cn/live/CBN_XP_ahwsHD.m3u8?sourcenet=HUNAN&nonstr=52cd0a49-481a-42e8-a63e-b75227071c0e&term=1797911346416&timestamp=1797907746416&sign=7ab656e0cf398aa97c4d1f700125f030&t=1&v=126&auth_key=1797907746-0-0-0319bc1f7bf4641f2cbea797332b8d69
+#EXTINF:-1 tvg-name="黑龙江卫视" group-title="卫视",黑龙江卫视 (720P)
+https://alicdn-hunan-live.5gtv.com.cn/live/CBN_XP_hljwsHD.m3u8?sourcenet=HUNAN&nonstr=4b97ffc1-d0ba-4fa7-9053-d05a689daccc&term=1797911759351&timestamp=1797908159351&sign=d5612600fe532a145767fae6568c326b&t=1&v=126&auth_key=1797908159-0-0-5788b8d86fa6c048109fdca1a368dd0e
+#EXTINF:-1 tvg-name="山东卫视" group-title="卫视",山东卫视 (720P)
+https://alicdn-hunan-live.5gtv.com.cn/live/CBN_XP_sdwsHD.m3u8?sourcenet=HUNAN&nonstr=21efbbfe-ea79-434d-b9a2-e04f575ad7af&term=1797911621780&timestamp=1797908021780&sign=e4da6b318dc4b5bd28cb7cf242ea48c6&t=1&v=126&auth_key=1797908021-0-0-f56b8a9e087d66acba8a2d3c71f25dd8
+#EXTINF:-1 tvg-name="重庆卫视" group-title="卫视",重庆卫视 (720P)
+https://alicdn-hunan-live.5gtv.com.cn/live/CBN_XP_cqwsHD.m3u8?sourcenet=HUNAN&nonstr=13a00b90-1d1b-4a1a-a9ef-57d15676899d&term=1797911647028&timestamp=1797908047028&sign=0a38d4d0bea210f47825ef5bd630278b&t=1&v=126&auth_key=1797908047-0-0-f213e69d497685a860854642bf3b7983
+#EXTINF:-1 tvg-name="河北卫视" group-title="卫视",河北卫视 (720P)
+https://alicdn-hunan-live.5gtv.com.cn/live/CBN_XP_hebwsHD.m3u8?sourcenet=HUNAN&nonstr=a68f67e9-22d4-411e-a812-6aa3a17301c4&term=1797910759250&timestamp=1797907159250&sign=1fb3d5ff16d9bc8ac166d7188cfafece&t=1&v=126&auth_key=1797907159-0-0-017ff2c2f3e72e11a52862dfb68f3423
+#EXTINF:-1 tvg-name="湖北卫视" group-title="卫视",湖北卫视 (720P)
+https://alicdn-hunan-live.5gtv.com.cn/live/CBN_XP_hubwsHD.m3u8?sourcenet=HUNAN&nonstr=d6b67df4-d815-4dab-a236-1da7cde3d48a&term=1797911704194&timestamp=1797908104194&sign=8e63f55ecbda1f604a67030690cd6a7c&t=1&v=126&auth_key=1797908104-0-0-858ff240a90b2d8cb46bcb61cc15efac
+#EXTINF:-1 tvg-name="广西卫视" group-title="卫视",广西卫视 (720P)
+https://alicdn-hunan-live.5gtv.com.cn/live/CBN_XP_gxws.m3u8?sourcenet=HUNAN&nonstr=b6f47bec-4800-4ba8-a7f3-e2b6576564a9&term=1797910451935&timestamp=1797906851935&sign=a1c401d817f00c7d47ff60cb300faa4f&t=1&v=126&auth_key=1797906852-0-0-3f7940dce4c74d15ec5c92e6ef4295c3
+#EXTINF:-1 tvg-name="辽宁卫视" group-title="卫视",辽宁卫视 (720P)
+https://alicdn-hunan-live.5gtv.com.cn/live/CBN_XP_lnwsHD.m3u8?sourcenet=HUNAN&nonstr=e7e331a8-e3c7-45cd-8fcd-d993de2917e3&term=1797911825018&timestamp=1797908225018&sign=6e025ae8279eaf2f23fa362ad5f36c67&t=1&v=126&auth_key=1797908225-0-0-d6113ed94ac9b2570b3d28127f5b3812
+#EXTINF:-1 tvg-name="天津卫视" group-title="卫视",天津卫视 (720P)
+https://alicdn-hunan-live.5gtv.com.cn/live/CBN_XP_tjwsHD.m3u8?sourcenet=HUNAN&nonstr=a927311b-810b-4100-a6f9-732a72c24999&term=1797910782468&timestamp=1797907182468&sign=fa926706c3ec129a56484fb3fdf805dc&t=1&v=126&auth_key=1797907182-0-0-767fa13ded3f53c26a4892a99f39ecdf
+#EXTINF:-1 tvg-name="海南卫视" group-title="卫视",海南卫视 (576P)
+https://alicdn-hunan-live.5gtv.com.cn/live/CBN_XP_lyws.m3u8?sourcenet=HUNAN&nonstr=03240d39-e471-409e-8143-1c83a2fb4937&term=1797911327999&timestamp=1797907727999&sign=c7aadca36841dd64a4162147f74ca052&t=1&v=126&auth_key=1797907728-0-0-aefd661c80917da86a5ad2eb23f8021a
+#EXTINF:-1 tvg-name="云南卫视" group-title="卫视",云南卫视 (576P)
+https://alicdn-hunan-live.5gtv.com.cn/live/CBN_XP_ynws.m3u8?sourcenet=HUNAN&nonstr=abdd2ce9-0b15-4273-8756-10ee1cad44cb&term=1797911654753&timestamp=1797908054753&sign=1bbda3025894057b0625f237dc0622ee&t=1&v=126&auth_key=1797908054-0-0-3232c424a38670e8607aac291a1507b2
 #EXTINF:-1 tvg-name="农林卫视" group-title="卫视",农林卫视 (404P)
-http://gxlive.snrtv.com/nlws-SD.m3u8
+http://stream.snrtv.com/sxbc-nl-iRSY38.m3u8
+#EXTINF:-1 tvg-name="海峡卫视" group-title="卫视",海峡卫视 (360P)
+https://live1-fuyun.fjtv.net/haixiapd/hd/live.m3u8?_upt=18af75e91797917591

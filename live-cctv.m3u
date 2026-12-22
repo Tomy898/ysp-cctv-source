@@ -1,17 +1,9 @@
 #EXTM3U x-tvg-url="https://live.fanmingming.cn/e.xml"
-# 央视频 — 2026-12-22 实测直连；组内按分辨率降序、同档按起播升序
-#EXTINF:-1 tvg-name="CCTV-8K (1080p)" group-title="央视频",CCTV-8K (1080p) (1080P)
-http://192.151.150.154/live/cctv8k.m3u8
+# 央视频 — 2026-12-22 实测；排序：分辨率降序 → 无鉴权优先 → 起播升序
 #EXTINF:-1 tvg-name="CCTV13" group-title="央视频",CCTV13 (1080P)
 http://ali-m-l.cztv.com/channels/lantian/channel21/1080p.m3u8
-#EXTINF:-1 tvg-name="CCTV17" group-title="央视频",CCTV17 (1080P)
-https://live.264788.xyz/channel/cctv17?streamid=348c8c0c04a6d2b900e5a3bcb4af8ce1&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
-#EXTINF:-1 tvg-name="CCTV怀旧剧场" group-title="央视频",CCTV怀旧剧场 (1080P)
-https://live.264788.xyz/channel/huaijiujuchang?streamid=7e5d1abdddde08f588234f3f640f75ff&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
-#EXTINF:-1 tvg-name="CCTV文化精品" group-title="央视频",CCTV文化精品 (1080P)
-https://live.264788.xyz/channel/yangshiwenhuajingpin?streamid=bc185d1ef1e528922e83efd845006277&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
-#EXTINF:-1 tvg-name="CCTV第一剧场" group-title="央视频",CCTV第一剧场 (1080P)
-https://live.264788.xyz/channel/diyijuchang?streamid=d81e188b59ece96b7e8f1ce34aea3ef8&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
+#EXTINF:-1 tvg-name="CCTV-8K (1080p)" group-title="央视频",CCTV-8K (1080p) (1080P)
+http://192.151.150.154/live/cctv8k.m3u8
 #EXTINF:-1 tvg-name="CGTN法语" group-title="央视频",CGTN法语 (1080P)
 http://espanol-liveali.cgtn.com/hls/LSveOGBaBw41Ea7ukkVAUdKQ220802LSTexu6xAuFH8VZNBLE1ZNEa220802cd.m3u8
 #EXTINF:-1 tvg-name="CGTN纪录" group-title="央视频",CGTN纪录 (1080P)
@@ -22,6 +14,32 @@ https://english-livebkali.cgtn.com/live/encgtn_0.m3u8
 https://0472.org/hls/cgtnx.m3u8
 #EXTINF:-1 tvg-name="CGTN阿语" group-title="央视频",CGTN阿语 (1080P)
 https://0472.org/hls/cgtna.m3u8
+#EXTINF:-1 tvg-name="CCTV9" group-title="央视频",CCTV9 (1080P)
+http://live-play-hls.cctvnews.cctv.com/CCTVChannel/channel_cctv9_mbd.m3u8?auth_key=1797961500-0-44dea7ccc6a42d8931525f32b4961a2a70c293fe22870ce0af18a4974b7f33b0-8a9e8628fad85a98401fd1474242a8d3&yid=44dea7ccc6a42d8931525f32b4961a2a70c293fe22870ce0af18a4974b7f33b0
+#EXTINF:-1 tvg-name="CCTV2" group-title="央视频",CCTV2 (1080P)
+http://live-play-hls.cctvnews.cctv.com/CCTVChannel/channel_cctv2_mbd.m3u8?auth_key=1797961500-0-44dea7ccc6a42d8931525f32b4961a2a70c293fe22870ce0af18a4974b7f33b0-ead5f59d65c6aaac029d42940e0a8c90&yid=44dea7ccc6a42d8931525f32b4961a2a70c293fe22870ce0af18a4974b7f33b0
+#EXTINF:-1 tvg-name="CCTV10" group-title="央视频",CCTV10 (1080P)
+http://live-play-hls.cctvnews.cctv.com/CCTVChannel/channel_cctv10_mbd.m3u8?auth_key=1797961500-0-44dea7ccc6a42d8931525f32b4961a2a70c293fe22870ce0af18a4974b7f33b0-505f58b229b2f5e6140295e9666f9bab&yid=44dea7ccc6a42d8931525f32b4961a2a70c293fe22870ce0af18a4974b7f33b0
+#EXTINF:-1 tvg-name="CCTV7" group-title="央视频",CCTV7 (1080P)
+http://live-play-hls.cctvnews.cctv.com/CCTVChannel/channel_cctv7_mbd.m3u8?auth_key=1797961500-0-44dea7ccc6a42d8931525f32b4961a2a70c293fe22870ce0af18a4974b7f33b0-d5b75bc2cd25b93de5d7cd6b947f9682&yid=44dea7ccc6a42d8931525f32b4961a2a70c293fe22870ce0af18a4974b7f33b0
+#EXTINF:-1 tvg-name="CCTV12" group-title="央视频",CCTV12 (1080P)
+http://live-play-hls.cctvnews.cctv.com/CCTVChannel/channel_cctv12_mbd.m3u8?auth_key=1797961500-0-44dea7ccc6a42d8931525f32b4961a2a70c293fe22870ce0af18a4974b7f33b0-97f195e609fc42829fc8887babaa335e&yid=44dea7ccc6a42d8931525f32b4961a2a70c293fe22870ce0af18a4974b7f33b0
+#EXTINF:-1 tvg-name="CCTV17" group-title="央视频",CCTV17 (1080P)
+http://live-play-hls.cctvnews.cctv.com/CCTVChannel/channel_cctv17_mbd.m3u8?auth_key=1797961500-0-44dea7ccc6a42d8931525f32b4961a2a70c293fe22870ce0af18a4974b7f33b0-eeb8e4f6d67c17cde2a385be82d2a441&yid=44dea7ccc6a42d8931525f32b4961a2a70c293fe22870ce0af18a4974b7f33b0
+#EXTINF:-1 tvg-name="CCTV1" group-title="央视频",CCTV1 (1080P)
+http://live-play-hls.cctvnews.cctv.com/CCTVChannel/channel_cctv1_mbd.m3u8?auth_key=1797961500-0-44dea7ccc6a42d8931525f32b4961a2a70c293fe22870ce0af18a4974b7f33b0-c3203e785b7ee032e4c7c6ef9649ef1a&yid=44dea7ccc6a42d8931525f32b4961a2a70c293fe22870ce0af18a4974b7f33b0
+#EXTINF:-1 tvg-name="CCTV4" group-title="央视频",CCTV4 (1080P)
+http://live-play-hls.cctvnews.cctv.com/CCTVChannel/channel_cctv4_mbd.m3u8?auth_key=1797961500-0-44dea7ccc6a42d8931525f32b4961a2a70c293fe22870ce0af18a4974b7f33b0-d94c379a4a01dae9cadd72615546baff&yid=44dea7ccc6a42d8931525f32b4961a2a70c293fe22870ce0af18a4974b7f33b0
+#EXTINF:-1 tvg-name="CCTV怀旧剧场" group-title="央视频",CCTV怀旧剧场 (1080P)
+https://live.264788.xyz/channel/huaijiujuchang?streamid=7e5d1abdddde08f588234f3f640f75ff&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
+#EXTINF:-1 tvg-name="CCTV文化精品" group-title="央视频",CCTV文化精品 (1080P)
+https://live.264788.xyz/channel/yangshiwenhuajingpin?streamid=bc185d1ef1e528922e83efd845006277&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
+#EXTINF:-1 tvg-name="CCTV第一剧场" group-title="央视频",CCTV第一剧场 (1080P)
+https://live.264788.xyz/channel/diyijuchang?streamid=d81e188b59ece96b7e8f1ce34aea3ef8&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
+#EXTINF:-1 tvg-name="CCTV5+" group-title="央视频",CCTV5+ (720P)
+http://hlsztemgsplive.miguvideo.com:8080/wd_r2/cctv/cctv5plusnew/1200/index.m3u8?msisdn=fe375aaf17bd5d64459d983fc15812b3&mdspid=&spid=699004&netType=0&sid=5500516288&pid=2028597139&timestamp=20261222104825&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=641886773&ParentNodeID=-99&assertID=5500516288&client_ip=27.29.164.136&SecurityKey=20261222104825&promotionId=&mvid=5102048803&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=d7d54abab723eaa2c4926d6fb80d4209&sv=10004&ct=android
+#EXTINF:-1 tvg-name="CCTV5" group-title="央视频",CCTV5 (720P)
+http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/cctv5hd265/51/20191230/index.m3u8?msisdn=7394abd43c0db2907e2130d3cfe97e1d&mdspid=&spid=699004&netType=0&sid=5500516171&pid=2028597139&timestamp=20261222103608&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=641886683&ParentNodeID=-99&assertID=5500516171&client_ip=27.29.166.25&SecurityKey=20261222103608&promotionId=&mvid=5102048712&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h265&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=519b957ea30c7ceb22483dab2f669198&sv=10004&ct=android
 #EXTINF:-1 tvg-name="CCTV-4 Europe" group-title="央视频",CCTV-4 Europe (720P)
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/cctv_4/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-name="CCTV5+体育赛事" group-title="央视频",CCTV5+体育赛事 (720P)

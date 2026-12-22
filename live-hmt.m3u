@@ -1,5 +1,5 @@
 #EXTM3U x-tvg-url="https://live.fanmingming.cn/e.xml"
-# 港澳台 — 2026-12-22 实测直连；组内按分辨率降序、同档按起播升序
+# 港澳台 — 2026-12-22 实测；排序：分辨率降序 → 无鉴权优先 → 起播升序
 #EXTINF:-1 tvg-name="凤凰中文台" group-title="港澳台",凤凰中文台 (720P)
 http://bobohome.ignorelist.com:20247/fengshows?id=2.m3u8
 #EXTINF:-1 tvg-name="凤凰资讯台" group-title="港澳台",凤凰资讯台 (720P)
