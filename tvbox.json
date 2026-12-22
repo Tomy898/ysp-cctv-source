@@ -1,0 +1,31 @@
+{
+  "lives": [
+    {
+      "name": "央视频",
+      "type": 0,
+      "url": "https://raw.githubusercontent.com/Tomy898/ysp-cctv-source/main/live-cctv.m3u",
+      "playerType": 1
+    },
+    {
+      "name": "卫视",
+      "type": 0,
+      "url": "https://raw.githubusercontent.com/Tomy898/ysp-cctv-source/main/live-satellite.m3u",
+      "playerType": 1
+    },
+    {
+      "name": "地方台",
+      "type": 0,
+      "url": "https://raw.githubusercontent.com/Tomy898/ysp-cctv-source/main/live-local.m3u",
+      "playerType": 1
+    },
+    {
+      "name": "港澳台",
+      "type": 0,
+      "url": "https://raw.githubusercontent.com/Tomy898/ysp-cctv-source/main/live-hmt.m3u",
+      "playerType": 1
+    }
+  ],
+  "sites": [],
+  "wallpaper": "",
+  "spider": ""
+}
